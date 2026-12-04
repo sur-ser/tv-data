@@ -1,0 +1,1543 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1.0" />
+    <!-- Meta -->
+    <meta name="description"
+        content="COA - Kerala Vision">
+    <meta name="author" content="COA - Kerala Vision">
+    <link rel="shortcut icon" href="img/logo/fav.png">
+    <title>COA KERALA</title>
+        <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;0,9..40,800;1,9..40,400&family=Outfit:wght@400;500;600;700;800;900&family=Playfair+Display:ital,wght@0,600;0,700;1,600;1,700;1,800&family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400;1,700&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/css/bootstrap.min.css" />
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.9.1/fonts/remixicon.css" rel="stylesheet">
+    <!-- Tailwind CSS 4 -->
+    <script src="https://unpkg.com/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="css/main.css?v=1795631802" />
+    <link rel="stylesheet" href="css/responsive.css?v=1795624097" />
+            </head>
+
+
+<body>
+
+    <!-- ============================================================  HEADER  -->
+    <header class="site-header" id="siteHeader">
+        <div class="container px-lg-0">
+
+            <!-- DESKTOP -->
+            <div class="hdr-desk" style="grid-template-columns: auto 1fr auto; gap: 2rem;">
+                <!-- LOGO LEFT -->
+                <a href="index.php" class="hdr-logo-wrap">
+                    <div class="hdr-logo-circle">
+                        <img src="img/logo/logo_coa.png" alt="COA Kerala"
+                            onerror="this.style.display='none';this.nextElementSibling.style.display='flex'" />
+                    </div>
+                </a>
+
+                <!-- RIGHT NAV + ACTIONS -->
+                <ul class="hdr-nav hdr-nav-r mb-0">
+                    <li><a href="index.php"
+                            class="nav-lnk active">Home</a></li>
+                    <li><a href="about.php" class="nav-lnk ">About
+                            Us</a></li>
+                    <li><a href="our-team.php" class="nav-lnk ">Our Team</a></li>
+                    <li class="has-dd">
+                        <a href="javascript:void(0)" class="nav-lnk ">Activities <i
+                                class="ri-arrow-down-s-line"></i></a>
+                        <ul class="dd-menu">
+                            <li><a href="news.php"
+                                    class=""><i
+                                        class="ri-newspaper-line"></i>Newspaper & Media</a></li>
+                            <!-- <li><a href="events.php" class=""><i class="ri-calendar-event-line"></i>Events</a></li> -->
+                            <!-- <li><a href="meetings.php"><i class="ri-team-line"></i>Meetings</a></li> -->
+                            <li><a href="gallery.php"
+                                    class=""><i
+                                        class="ri-gallery-line"></i>Gallery</a></li>
+                            <li><a href="https://kccl.tv/" target="_blank"><i class="ri-tv-line"></i>KCCL</a></li>
+                            <li><a href="#" target="_blank"><i class="ri-tv-line"></i>KVBL</a></li>
+                            <!-- <li><a href="cable-darshan.php"><i class="ri-book-open-line"></i>Cable Darshan</a></li> -->
+                            <!-- <li><a href="coa-membership-entry.php"><i class="ri-user-add-line"></i>Membership Apply</a></li> -->
+                        </ul>
+                    </li>
+                    <!-- <li><a href="directory.php" class="nav-lnk">Directory</a></li> -->
+                    <li class="has-dd">
+                        <a href="javascript:void(0)" class="nav-lnk ">Information <i
+                                class="ri-arrow-down-s-line"></i></a>
+                        <ul class="dd-menu">
+                            <li><a href="channel-list.php"
+                                    class=""><i
+                                        class="ri-tv-line"></i>Channel List</a></li>
+                            <!-- <li><a href="tariff-plans.php"><i class="ri-price-tag-3-line"></i>Tariff Plans</a></li> -->
+                            <!-- <li><a href="trai-regulations.php"><i class="ri-file-list-3-line"></i>TRAI Regulations</a></li> -->
+                            <li><a href="downloads.php"
+                                    class=""><i
+                                        class="ri-download-2-line"></i>Downloads</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="contact.php"
+                            class="nav-lnk ">Get In Touch</a>
+                    </li>
+                    <li>
+                        <!-- search + profile dropdown -->
+                        <div class="hdr-actions">
+                            <!-- <button class="hdr-icon-btn" id="searchToggleDesk" title="Search Directory">
+                            <i class="ri-user-search-line" style="line-height: normal;"></i>
+                        </button> -->
+                                                            <!-- <a href="login.php" class="hdr-login-btn btn-sm" title="Member Login">
+                                <i class="ri-user-6-line"></i> Login
+                            </a> -->
+                                                    </div>
+                    </li>
+                </ul>
+            </div>
+
+            <!-- MOBILE -->
+            <div class="hdr-mob">
+                <!-- LEFT: hamburger + pill logo -->
+                <div class="hdr-mob-left">
+                    <button class="mob-tog" id="mobTog"><i class="ri-menu-line"></i></button>
+                    <a href="index.php" class="mob-logo-pill">
+                        <div class="mob-logo-icon">
+                            <img src="https://design.kvse.in/vlib/coa/img/logo/logo_coa.png" alt="COA"
+                                onerror="this.style.display='none';this.nextElementSibling.style.display='flex'" />
+                        </div>
+                    </a>
+                </div>
+                <!-- RIGHT: search icon + profile dropdown -->
+                <div class="hdr-mob-right">
+                    <!-- <button class="hdr-icon-btn" id="searchToggleMob" title="Directory">
+                        <i class="ri-user-search-line" style="line-height: normal;"></i>
+                    </button> -->
+
+                                            <!-- <a href="login.php" class="hdr-login-btn btn-sm" style="padding: 0.5rem 0.8rem; font-size: 0.8rem;">
+                            <i class="ri-user-6-line"></i>
+                        </a> -->
+                                    </div>
+            </div>
+
+            <!-- MOBILE DRAWER -->
+            <div class="mob-drawer" id="mobDrawer">
+                <div class="mob-lnk active-lnk"><a
+                        href="index.php"><span>Home</span></a></div>
+                <div class="mob-lnk "><a
+                        href="about.php"><span>About Us</span></a></div>
+                <!-- <div class="mob-lnk" data-sub="sub-team"><span>Our Team</span><i class="ri-arrow-down-s-line"></i></div>
+                <div class="mob-sub" id="sub-team">
+                    <a href="#"><i class="ri-user-star-line"></i>Executive Board</a>
+                    <a href="#"><i class="ri-shield-star-line"></i>Office Bearers</a>
+                    <a href="#"><i class="ri-map-pin-user-line"></i>District Heads</a>
+                </div> -->
+                <div class="mob-lnk "><a href="our-team.php"><span>Our Team</span></a>
+                </div>
+                <div class="mob-lnk " data-sub="sub-act">
+                    <span>Activities</span><i
+                        class="ri-arrow-down-s-line"></i>
+                </div>
+                <div class="mob-sub " id="sub-act">
+                    <a href="news.php"
+                        class=""><i
+                            class="ri-newspaper-line"></i>Newspaper & Media</a>
+                    <!-- <a href="events.php" class=""><i class="ri-calendar-event-line"></i>Events</a> -->
+                    <!-- <a href="meetings.php"><i class="ri-team-line"></i>Meetings</a> -->
+                    <a href="gallery.php"
+                        class=""><i
+                            class="ri-gallery-line"></i>Gallery</a>
+                    <!-- <a href="cable-darshan.php"><i class="ri-book-open-line"></i>Cable Darshan</a> -->
+                    <!-- <a href="coa-membership-entry.php"><i class="ri-user-add-line"></i>Membership Apply</a> -->
+                </div>
+                <div class="mob-lnk " data-sub="sub-info"><span>Information</span><i
+                        class="ri-arrow-down-s-line"></i>
+                </div>
+                <div class="mob-sub " id="sub-info">
+                    <a href="channel-list.php" class=""><i
+                            class="ri-tv-line"></i>Channel List</a>
+                    <!-- <a href="tariff-plans.php"><i class="ri-price-tag-3-line"></i>Tariff Plans</a> -->
+                    <!-- <a href="trai-regulations.php"><i class="ri-file-list-3-line"></i>TRAI Regulations</a> -->
+                    <a href="downloads.php"
+                        class=""><i
+                            class="ri-download-2-line"></i>Downloads</a>
+                </div>
+                <!-- <div class="mob-lnk"><a href="directory.php"><span>Directory</span></a></div> -->
+                <div class="mob-lnk "><a
+                        href="contact.php"><span>Get In Touch</span></a></div>
+                                    <div class="mob-login-row">
+                        <a href="login.php" class="btn-login" style="text-decoration: none;"><i
+                                class="ri-shield-user-line"></i>
+                            Member Login</a>
+                    </div>
+                            </div>
+
+        </div>
+    </header>
+
+    <!-- ============================================================  LOGOUT MODAL  -->
+    <div class="modal fade" id="logoutModal" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered modal-interstellar">
+            <div class="modal-content border-0 shadow-2xl rounded-3xl overflow-hidden reveal">
+                <div class="modal-body p-0">
+                    <div class="p-5 text-center bg-white">
+                        <div
+                            class="modal-icon-box w-20 h-20 bg-red-50 text-red-600 rounded-full flex items-center justify-center mx-auto mb-6 shadow-sm border border-red-100">
+                            <i class="ri-logout-circle-r-line text-4xl"></i>
+                        </div>
+                        <h3 class="modal-title-custom text-2xl font-black text-slate-900 mb-2">Confirm Logout</h3>
+                        <p class="modal-text-custom text-slate-500 font-medium mb-8">Are you sure you want to end your
+                            current session and logout from the COA Kerala portal?</p>
+
+                        <div class="flex gap-3 justify-center modal-actions-custom">
+                            <button type="button"
+                                class="btn-sm px-4 py-2 bg-slate-100 hover:bg-slate-200 text-slate-700 rounded-xl font-bold transition-all border-0 hover:scale-105 active:scale-95"
+                                data-bs-dismiss="modal">Stay Logged In</button>
+                            <a href="?logout=true"
+                                class="btn-sm px-4 py-2 bg-red-600 hover:bg-red-700 text-white rounded-xl font-bold transition-all shadow-lg shadow-red-200 no-underline hover:scale-105 active:scale-95">Yes,
+                                Logout</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ============================================================  SEARCH OVERLAY  -->
+    <div class="s-overlay" id="searchOverlay">
+        <button class="s-close-btn" id="searchClose"><i class="ri-close-line"></i></button>
+        <div class="s-modal">
+            <p class="s-lbl">Search COA Directory</p>
+            <div class="s-row">
+                <input type="text" id="searchInput" placeholder="Search a Member" autocomplete="off" />
+                <button class="s-go" id="searchGo"><i class="ri-search-line"></i></button>
+            </div>
+            <p class="s-hint">Press <kbd>Esc</kbd> to close</p>
+        </div>
+    </div><!-- Slick Slider -->
+<link rel="stylesheet" type="text/css"
+    href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.9.0/slick.min.css" />
+<link rel="stylesheet" type="text/css"
+    href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.9.0/slick-theme.min.css" />
+<style>
+    .slick-next:before,
+    .slick-prev:before {
+        display: none;
+    }
+
+    .slick-dotted.slick-slider {
+        margin-bottom: 0 !important;
+    }
+
+    .stats-strip {
+        margin-top: 0 !important;
+    }
+</style>
+
+<div class="home-page overflow-hidden">
+    <!-- ============================================================  HERO  -->
+    <div class="hero-slider">
+        <!-- SLIDE 1: Uniting Operators -->
+        <div class="hero-slide">
+            <section class="hero-slide-full">
+                <img src="img/home/banner/slider01.jpg" alt="Bringing Cable Operators Together Across India"
+                    class="hero-banner-img">
+            </section>
+        </div>
+
+        <!-- SLIDE 2: Digital TV Revolution -->
+        <div class="hero-slide">
+            <section class="hero-slide-full">
+                <img src="img/home/banner/slider02.jpg" alt="Built on Community. Driven by Collective Enterprise"
+                    class="hero-banner-img">
+            </section>
+        </div>
+
+        <!-- SLIDE 3: Fiber Backbone -->
+        <div class="hero-slide">
+            <section class="hero-slide-full">
+                <img src="img/home/banner/slider03.jpg" alt="From Cable Television to a Growing Business Ecosystem"
+                    class="hero-banner-img">
+            </section>
+        </div>
+
+        <!-- SLIDE 4: Promotional Banner -->
+        <div class="hero-slide">
+            <section class="hero-slide-full">
+                <img src="img/home/banner/slider04.jpg" alt="One Community. Multiple Businesses. Shared Growth"
+                    class="hero-banner-img">
+            </section>
+        </div>
+    </div>
+
+    <!-- ============================================================  STATS STRIP  -->
+    <div class="stats-strip relative z-20">
+        <div class="row g-0">
+            <div class="col-6 col-md-4 reveal in">
+                <div class="stat-cell">
+                    <div class="stat-ico"><i class="ri-tv-2-line"></i></div>
+                    <div>
+                        <div class="stat-val"><span class="cu" data-to="7000">7,000</span><sup>+</sup></div>
+                        <div class="stat-lbl">Operators</div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-6 col-md-4 reveal rd1 in">
+                <div class="stat-cell">
+                    <div class="stat-ico"><i class="ri-building-2-line"></i></div>
+                    <div>
+                        <div class="stat-val"><span class="cu" data-to="7">07</span><sup>+</sup></div>
+                        <div class="stat-lbl">initiatives</div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-6 col-md-4 reveal rd2 in">
+                <div class="stat-cell">
+                    <div class="stat-ico"><i class="ri-map-pin-2-line"></i></div>
+                    <div>
+                        <div class="stat-val"><span class="cu" data-to="14">14</span></div>
+                        <div class="stat-lbl">Districts</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ============================================================  LEADERSHIP (CINEMATIC DARK)  -->
+    <style>
+        .section-leadership .leader-card-modern {
+            position: relative;
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid rgba(255, 255, 255, 0.12);
+            border-radius: 24px;
+            overflow: hidden;
+            backdrop-filter: blur(14px);
+            -webkit-backdrop-filter: blur(14px);
+            transition: all 0.4s cubic-bezier(0.25, 0.8, 0.25, 1);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+            cursor: pointer;
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .section-leadership .leader-card-modern:hover,
+        .section-leadership .leader-card-modern.is-active {
+            transform: translateY(-8px);
+            border-color: rgba(232, 186, 55, 0.55);
+            box-shadow: 0 20px 45px rgba(0, 0, 0, 0.55), 0 0 30px rgba(232, 186, 55, 0.2);
+        }
+
+        .section-leadership .leader-card-media {
+            position: relative;
+            width: 100%;
+            height: 380px;
+            overflow: hidden;
+            background: #0d082c;
+        }
+
+        .section-leadership .leader-card-media img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            object-position: center 15%;
+            transition: transform 0.65s cubic-bezier(0.25, 0.8, 0.25, 1);
+            display: block;
+        }
+
+        .section-leadership .leader-card-modern:hover .leader-card-media img,
+        .section-leadership .leader-card-modern.is-active .leader-card-media img {
+            transform: scale(1.06);
+        }
+
+        .section-leadership .leader-card-gradient {
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(180deg, rgba(0, 0, 0, 0.1) 0%, transparent 40%, rgba(13, 8, 40, 0.85) 80%, rgba(13, 8, 40, 0.98) 100%);
+            pointer-events: none;
+            z-index: 2;
+        }
+
+        .section-leadership .leader-badge-highlight {
+            position: absolute;
+            top: 1.15rem;
+            left: 1.15rem;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.45rem;
+            background: linear-gradient(135deg, #f59e0b 0%, #d97706 100%);
+            color: #120c42;
+            font-size: 0.72rem;
+            font-weight: 800;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+            padding: 0.45rem 1rem;
+            border-radius: 999px;
+            box-shadow: 0 4px 18px rgba(245, 158, 11, 0.5), 0 0 0 1px rgba(255, 255, 255, 0.4);
+            z-index: 5;
+            transition: all 0.3s ease;
+        }
+
+        .section-leadership .leader-badge-highlight i {
+            font-size: 0.9rem;
+            color: #120c42;
+        }
+
+        .section-leadership .leader-card-modern:hover .leader-badge-highlight,
+        .section-leadership .leader-card-modern.is-active .leader-badge-highlight {
+            transform: scale(1.05);
+            box-shadow: 0 6px 24px rgba(245, 158, 11, 0.75);
+        }
+
+        .section-leadership .leader-card-info {
+            position: relative;
+            padding: 1.35rem 1.4rem;
+            background: rgba(13, 8, 40, 0.88);
+            border-top: 1px solid rgba(255, 255, 255, 0.08);
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 0.75rem;
+            z-index: 3;
+            flex-grow: 1;
+        }
+
+        .section-leadership .leader-card-name-wrap h4 {
+            color: #ffffff !important;
+            font-size: 1.25rem;
+            font-weight: 800;
+            margin: 0;
+            letter-spacing: -0.01em;
+            line-height: 1.25;
+        }
+
+        .section-leadership .leader-card-role-sub {
+            font-size: 0.75rem;
+            color: var(--yellow);
+            font-weight: 700;
+            letter-spacing: 0.06em;
+            text-transform: uppercase;
+            margin-top: 0.35rem;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.35rem;
+        }
+
+        .section-leadership .leader-card-trigger {
+            width: 38px;
+            height: 38px;
+            flex-shrink: 0;
+            border-radius: 50%;
+            background: rgba(232, 186, 55, 0.15);
+            border: 1px solid rgba(232, 186, 55, 0.4);
+            color: var(--yellow);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.2rem;
+            transition: all 0.35s cubic-bezier(0.25, 0.8, 0.25, 1);
+        }
+
+        .section-leadership .leader-card-modern:hover .leader-card-trigger,
+        .section-leadership .leader-card-modern.is-active .leader-card-trigger {
+            background: var(--yellow);
+            color: #16106a;
+            transform: rotate(45deg);
+            box-shadow: 0 4px 14px rgba(232, 186, 55, 0.5);
+        }
+
+        .section-leadership .leader-card-overlay {
+            position: absolute;
+            inset: 0;
+            background: #0d082c;
+            background: linear-gradient(180deg, #181152 0%, #0c0824 100%);
+            padding: 2rem 1.75rem 1.5rem;
+            display: flex;
+            flex-direction: column;
+            opacity: 0;
+            visibility: hidden;
+            transform: translateY(30px);
+            transition: all 0.35s cubic-bezier(0.25, 0.8, 0.25, 1);
+            z-index: 10;
+            pointer-events: none;
+            border-radius: 24px;
+            overflow: hidden;
+        }
+
+        .section-leadership .leader-card-modern:hover:not(.is-dismissed) .leader-card-overlay,
+        .section-leadership .leader-card-modern.is-active:not(.is-dismissed) .leader-card-overlay {
+            opacity: 1;
+            visibility: visible;
+            transform: translateY(0);
+            pointer-events: auto;
+        }
+
+        .section-leadership .leader-card-modern:hover:not(.is-dismissed) .leader-card-info,
+        .section-leadership .leader-card-modern.is-active:not(.is-dismissed) .leader-card-info {
+            opacity: 0;
+        }
+
+        /* Dismissed card override to ensure close button immediately hides overlay even when hovered */
+        .section-leadership .leader-card-modern.is-dismissed .leader-card-overlay,
+        .section-leadership .leader-card-modern.is-dismissed:hover .leader-card-overlay {
+            opacity: 0 !important;
+            visibility: hidden !important;
+            transform: translateY(30px) !important;
+            pointer-events: none !important;
+        }
+
+        .section-leadership .leader-card-modern.is-dismissed .leader-card-info,
+        .section-leadership .leader-card-modern.is-dismissed:hover .leader-card-info {
+            opacity: 1 !important;
+        }
+
+        .section-leadership .leader-card-modern.is-dismissed .leader-card-trigger,
+        .section-leadership .leader-card-modern.is-dismissed:hover .leader-card-trigger {
+            background: rgba(232, 186, 55, 0.15) !important;
+            color: var(--yellow) !important;
+            transform: rotate(0deg) !important;
+            box-shadow: none !important;
+        }
+
+        .section-leadership .leader-overlay-top {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            margin-bottom: 0.75rem;
+            flex-shrink: 0;
+        }
+
+        .section-leadership .leader-overlay-quote-ico {
+            width: 46px;
+            height: 46px;
+            border-radius: 12px;
+            background: rgba(232, 186, 55, 0.18);
+            border: 1px solid rgba(232, 186, 55, 0.35);
+            color: var(--yellow);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5rem;
+        }
+
+        .section-leadership .leader-overlay-close {
+            background: rgba(255, 255, 255, 0.12);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            color: #ffffff;
+            width: 34px;
+            height: 34px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.1rem;
+            transition: all 0.2s ease;
+            cursor: pointer;
+            position: relative;
+            z-index: 25;
+        }
+
+        .section-leadership .leader-overlay-close:hover {
+            background: rgba(188, 6, 16, 0.9);
+            color: #ffffff;
+            transform: scale(1.1);
+        }
+
+        .section-leadership .leader-overlay-body {
+            flex: 1;
+            min-height: 0;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            padding: 0.5rem 0;
+            overflow: hidden;
+        }
+
+        .section-leadership .leader-overlay-tag {
+            font-size: 0.72rem;
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: 0.12em;
+            color: var(--yellow);
+            margin-bottom: 0.3rem;
+            display: flex;
+            align-items: center;
+            gap: 0.35rem;
+            flex-shrink: 0;
+        }
+
+        .section-leadership .leader-overlay-name {
+            font-size: 1.35rem;
+            font-weight: 800;
+            color: #ffffff !important;
+            margin-bottom: 0.85rem;
+            letter-spacing: -0.01em;
+            line-height: 1.25;
+            flex-shrink: 0;
+        }
+
+        .section-leadership .leader-overlay-desc {
+            font-size: 0.93rem;
+            line-height: 1.7;
+            color: rgba(255, 255, 255, 0.92) !important;
+            font-weight: 400;
+            margin: 0;
+            font-style: italic;
+            border-left: 2px solid var(--yellow);
+            padding-left: 0.9rem;
+            padding-right: 0.5rem;
+            max-height: 250px;
+            overflow-y: auto;
+            overscroll-behavior: contain;
+            -webkit-overflow-scrolling: touch;
+            scrollbar-width: thin;
+            scrollbar-color: var(--yellow) rgba(255, 255, 255, 0.1);
+        }
+
+        .section-leadership .leader-overlay-desc::-webkit-scrollbar {
+            width: 5px;
+        }
+
+        .section-leadership .leader-overlay-desc::-webkit-scrollbar-track {
+            background: rgba(255, 255, 255, 0.08);
+            border-radius: 10px;
+        }
+
+        .section-leadership .leader-overlay-desc::-webkit-scrollbar-thumb {
+            background: var(--yellow);
+            border-radius: 10px;
+        }
+
+        .section-leadership .leader-overlay-desc::-webkit-scrollbar-thumb:hover {
+            background: #f5cf65;
+        }
+
+
+        @media (max-width: 991px) {
+            .section-leadership .leader-card-media {
+                height: 350px;
+            }
+
+            .section-leadership .leader-card-overlay {
+                padding: 1.6rem 1.4rem;
+            }
+        }
+
+        @media (max-width: 576px) {
+            .section-leadership .leader-card-media {
+                height: 320px;
+            }
+
+            .section-leadership .leader-overlay-desc {
+                font-size: 0.88rem;
+                line-height: 1.55;
+            }
+        }
+    </style>
+    <section class="s-pad section-leadership bg-secondary relative overflow-hidden">
+        <!-- Background Elements -->
+        <div class="absolute inset-0 z-0">
+            <img src="img/home/leadership_bg.png" alt="Leadership Background"
+                class="w-full h-full object-cover opacity-20 grayscale">
+            <div class="absolute inset-0 bg-gradient-to-t from-dark via-dark/70 to-dark/30"></div>
+        </div>
+
+        <!-- Decorative Glows -->
+        <div class="absolute top-1/4 left-1/4 w-[400px] h-[400px] bg-primary/20 rounded-full blur-[120px] opacity-30">
+        </div>
+        <div
+            class="absolute bottom-1/4 right-1/4 w-[400px] h-[400px] bg-secondary/15 rounded-full blur-[100px] opacity-20">
+        </div>
+
+        <div class="container relative z-10">
+            <div class="row align-items-end mb-4 reveal in">
+                <div class="col-12 col-lg">
+                    <div class="eyebrow text-warning"><span class="cu" data-to="7000">0</span>+
+                        Operators
+                    </div>
+                    <h2 class="s-title text-white">State Leadership</h2>
+                    <p class="s-sub text-light mb-0 w-lg-75">The driving force behind Kerala's cooperative cable
+                        revolution,
+                        committed to
+                        empowering local operators and subscribers through unity and innovation.</p>
+                </div>
+                <!-- <div class="col-12 col-lg-auto text-center mt-4 mt-lg-0">
+                    <button class="btn-va-outline">
+                        <i class="ri-group-line"></i> <span class="cu" data-to="6000">0</span>+
+                        View All
+                    </button>
+                </div> -->
+            </div>
+
+            <div class="row g-4 justify-content-center">
+                <!-- LEADER 1: PRESIDENT -->
+                <div class="col-lg-4 col-md-6 col-12 reveal">
+                    <div class="leader-card-modern" role="button" tabindex="0"
+                        aria-label="View description for Mr. Praveen Mohan, President">
+                        <!-- Media & Highlight Badge -->
+                        <div class="leader-card-media">
+                            <img src="img/home/praveen-mohan.jpg" alt="Mr. Praveen Mohan - President" loading="lazy">
+                            <div class="leader-card-gradient"></div>
+                            <span class="leader-badge-highlight">
+                                <i class="ri-shield-star-fill"></i> President
+                            </span>
+                        </div>
+
+                        <!-- Card Footer / Resting Info -->
+                        <div class="leader-card-info">
+                            <div class="leader-card-name-wrap">
+                                <h4>Mr. Praveen Mohan</h4>
+                                <span class="leader-card-role-sub"><i class="ri-vip-crown-2-line"></i>
+                                    President</span>
+                            </div>
+                            <div class="leader-card-trigger" title="Click or hover to read description">
+                                <i class="ri-eye-line" style="line-height: normal;"></i>
+                            </div>
+                        </div>
+
+                        <!-- Description Overlay (Hover / Click Reveal) -->
+                        <div class="leader-card-overlay">
+                            <div class="leader-overlay-top">
+                                <div class="leader-overlay-quote-ico">
+                                    <i class="ri-double-quotes-l"></i>
+                                </div>
+                                <button type="button" class="leader-overlay-close" aria-label="Close message"
+                                    title="Close">
+                                    <i class="ri-close-line"></i>
+                                </button>
+                            </div>
+                            <div class="leader-overlay-body">
+                                <div class="leader-overlay-tag">
+                                    <i class="ri-shield-star-fill"></i> President
+                                </div>
+                                <h4 class="leader-overlay-name">Mr. Praveen Mohan</h4>
+                                <p class="leader-overlay-desc">
+                                    "Many write and study history, but only a few have the distinction of making it.
+                                    Kerala's cable TV operators are among those few.
+                                    Under the banner of the Cable TV Operators Association (COA), thousands of
+                                    small-scale entrepreneurs united to build Kerala Vision into a leading force in the
+                                    digital cable TV and broadband industry, competing with major national and
+                                    international corporations.
+                                    Through collective investment, advanced technology and affordable, quality services,
+                                    they transformed challenges into opportunities and established a successful model of
+                                    collective entrepreneurship.
+                                    Today, Kerala Vision is expanding into new sectors, including Total Service Provider
+                                    (TSP) solutions, tourism (YES TO GO), technical education (KITM) and online
+                                    marketing, while extending its presence beyond Kerala.
+                                    Kerala Vision has become an inspiring national model of what collective strength and
+                                    entrepreneurial vision can achieve. We are not merely part of an organisation; we
+                                    are part of a remarkable history-making movement, and every one of us can take pride
+                                    in this achievement."
+                                </p>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+
+                <!-- LEADER 2: GENERAL SECRETARY -->
+                <div class="col-lg-4 col-md-6 col-12 reveal stagger-1">
+                    <div class="leader-card-modern" role="button" tabindex="0"
+                        aria-label="View description for Mr. Suresh P.B., General Secretary">
+                        <!-- Media & Highlight Badge -->
+                        <div class="leader-card-media">
+                            <img src="img/home/suresh-pb.jpg" alt="Mr. Suresh P.B. - General Secretary" loading="lazy">
+                            <div class="leader-card-gradient"></div>
+                            <span class="leader-badge-highlight">
+                                <i class="ri-medal-fill"></i> General Secretary
+                            </span>
+                        </div>
+
+                        <!-- Card Footer / Resting Info -->
+                        <div class="leader-card-info">
+                            <div class="leader-card-name-wrap">
+                                <h4>Mr. Suresh P.B.</h4>
+                                <span class="leader-card-role-sub"><i class="ri-government-line"></i> General
+                                    Secretary</span>
+                            </div>
+                            <div class="leader-card-trigger" title="Click or hover to read description">
+                                <i class="ri-eye-line" style="line-height: normal;"></i>
+                            </div>
+                        </div>
+
+                        <!-- Description Overlay (Hover / Click Reveal) -->
+                        <div class="leader-card-overlay">
+                            <div class="leader-overlay-top">
+                                <div class="leader-overlay-quote-ico">
+                                    <i class="ri-double-quotes-l"></i>
+                                </div>
+                                <button type="button" class="leader-overlay-close" aria-label="Close message"
+                                    title="Close">
+                                    <i class="ri-close-line"></i>
+                                </button>
+                            </div>
+                            <div class="leader-overlay-body">
+                                <div class="leader-overlay-tag">
+                                    <i class="ri-medal-fill"></i> General Secretary
+                                </div>
+                                <h4 class="leader-overlay-name">Mr. Suresh P.B.</h4>
+                                <p class="leader-overlay-desc">
+                                    "Dear Friends,
+                                    <br />
+                                    Our organization’s journey is a people’s movement built on unity, resilience, and
+                                    the ability to adapt to every wave of technological change, with cable TV operators
+                                    playing a vital role in connecting communities across Kerala. As the industry
+                                    evolves towards broadband, OTT, digital services, and AI, COA remains committed to
+                                    protecting operators’ rights, representing their interests, strengthening unity, and
+                                    supporting sustainable growth. Our future depends on embracing new opportunities,
+                                    adopting emerging technologies, and building sustainable business models together.
+                                    COA is more than an association; it represents the hope, strength, and livelihood of
+                                    thousands of entrepreneurs. Together, through unity, mutual trust, and collective
+                                    action, let us turn change into progress and shared growth."
+                                </p>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+
+                <!-- LEADER 3: TREASURER -->
+                <div class="col-lg-4 col-md-6 col-12 reveal stagger-2">
+                    <div class="leader-card-modern" role="button" tabindex="0"
+                        aria-label="View description for Mr. Binu Sivadas, Treasurer">
+                        <!-- Media & Highlight Badge -->
+                        <div class="leader-card-media">
+                            <img src="img/home/binu-sivadas.jpg" alt="Mr. Binu Sivadas - Treasurer" loading="lazy">
+                            <div class="leader-card-gradient"></div>
+                            <span class="leader-badge-highlight">
+                                <i class="ri-wallet-3-fill"></i> Treasurer
+                            </span>
+                        </div>
+
+                        <!-- Card Footer / Resting Info -->
+                        <div class="leader-card-info">
+                            <div class="leader-card-name-wrap">
+                                <h4>Mr. Binu Sivadas</h4>
+                                <span class="leader-card-role-sub"><i class="ri-funds-line"></i> Treasurer</span>
+                            </div>
+                            <div class="leader-card-trigger" title="Click or hover to read description">
+                                <i class="ri-eye-line" style="line-height: normal;"></i>
+                            </div>
+                        </div>
+
+                        <!-- Description Overlay (Hover / Click Reveal) -->
+                        <div class="leader-card-overlay">
+                            <div class="leader-overlay-top">
+                                <div class="leader-overlay-quote-ico">
+                                    <i class="ri-double-quotes-l"></i>
+                                </div>
+                                <button type="button" class="leader-overlay-close" aria-label="Close message"
+                                    title="Close">
+                                    <i class="ri-close-line"></i>
+                                </button>
+                            </div>
+                            <div class="leader-overlay-body">
+                                <div class="leader-overlay-tag">
+                                    <i class="ri-wallet-3-fill"></i> Treasurer
+                                </div>
+                                <h4 class="leader-overlay-name">Mr. Binu Sivadas</h4>
+                                <p class="leader-overlay-desc">
+                                    "COA (Cable TV Operators Association) is a remarkable people's movement that united
+                                    Kerala's independent cable operators under a shared vision, laying the foundation
+                                    for the powerful brand, Kerala Vision.
+
+                                    Built on collective strength and grassroots entrepreneurship, Kerala Vision has
+                                    evolved from cable television into digital, broadband and internet services, setting
+                                    a national benchmark and expanding into diverse business sectors.
+
+                                    At a time when digital connectivity is increasingly driven by large corporate
+                                    interests, Kerala Vision stands apart through its commitment to making affordable
+                                    digital services accessible to all. Beyond business, it represents a proud people's
+                                    movement championing digital inclusion, local entrepreneurship and social progress."
+                                </p>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================================  NEWS HIGHLIGHTS  -->
+    <section class="section-events s-pad">
+        <div class="container px-lg-0 relative">
+            <div class="row align-items-end mb-4 reveal">
+                <div class="col-12 col-lg">
+                    <div class="eyebrow text-yellow"><span class="cu" data-to="2">0</span>+ Latest Updates</div>
+                    <h2 class="s-title text-white">News Highlights</h2>
+                    <p class="s-sub text-light">Official announcements, regulatory updates, and key developments across
+                        Kerala's cable TV network.</p>
+                </div>
+                <div class="col-12 col-lg-auto text-center d-flex flex-wrap justify-content-center gap-3">
+                    <a href="news.php" class="btn-va-outline">
+                        <i class="ri-newspaper-line"></i> View All News <i class="ri-arrow-right-line"></i>
+                    </a>
+                </div>
+            </div>
+            <div class="row g-3">
+                                                                        <div class="col-md-4 reveal">
+                        <div class="ev-card d-flex flex-column h-100">
+                            <div class="ev-img">
+                                <img src="img/gallery/mega-cable-fest/whatsapp-image-2026-11-10-at-12.51.56-pm-(6).jpeg" alt="Mega Cable Fest from November 26 at Rajiv Gandhi Indoor Stadium, Kadavanthra, Kochi"
+                                    style="object-position: center 45%;">
+                                <div class="ev-date"><i class="ri-calendar-event-line"></i>
+                                    26–28 Nov 2026                                </div>
+                            </div>
+                            <div class="ev-body d-flex flex-column flex-grow-1">
+                                <h4><a href="news-details.php?id=3">Mega Cable Fest from November 26 in Kochi</a>
+                                </h4>
+                                <div class="ev-meta">
+                                    <div class="ev-mr"><i class="ri-map-pin-line"></i>
+                                        Rajiv Gandhi Indoor Stadium, Kadavanthra                                    </div>
+                                </div>
+                                <p class="ev-exc">The 24th edition of South India&#039;s largest digital cable, broadcast, and broadband exhibition takes place November 26–28 in Kochi, featuring around 100 stalls, leading channels, and expert seminars.</p>
+                                <div class="d-flex align-items-center justify-content-between mt-auto pt-3">
+                                    <span class="text-white-50 text-xs"><i class="ri-image-line"></i>
+                                        6                                        Clippings</span>
+                                    <a href="news-details.php?id=3" class="btn-ev m-0">Read More <i
+                                            class="ri-arrow-right-line"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                                                        <div class="col-md-4 reveal">
+                        <div class="ev-card d-flex flex-column h-100">
+                            <div class="ev-img">
+                                <img src="img/news/sep21-cover.jpg" alt="Kerala Vision Donates BLS Ambulance to Nileshwaram Taluk Hospital; Minister M. Liju Performs Key Handover"
+                                    style="object-position: center 35%;">
+                                <div class="ev-date"><i class="ri-time-line"></i>
+                                    Recent                                </div>
+                            </div>
+                            <div class="ev-body d-flex flex-column flex-grow-1">
+                                <h4><a href="news-details.php?id=2">Kerala Vision Donates BLS Ambulance to Nileshwaram Taluk Hospital; Minister M. Liju Performs Key Handover</a>
+                                </h4>
+                                <div class="ev-meta">
+                                    <div class="ev-mr"><i class="ri-map-pin-line"></i>
+                                        Nileshwaram Taluk Hospital, Kasaragod                                    </div>
+                                </div>
+                                <p class="ev-exc">As part of the &#039;One Ambulance per District&#039; initiative, a state-of-the-art Force BLS ambulance worth over ₹25 lakh was donated to Nileshwaram Taluk Hospital, with Minister M. Liju handing over the key to Deputy DMO Rashmi Mathew.</p>
+                                <div class="d-flex align-items-center justify-content-between mt-auto pt-3">
+                                    <span class="text-white-50 text-xs"><i class="ri-image-line"></i>
+                                        9                                        Clippings</span>
+                                    <a href="news-details.php?id=2" class="btn-ev m-0">Read More <i
+                                            class="ri-arrow-right-line"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                                                        <div class="col-md-4 reveal">
+                        <div class="ev-card d-flex flex-column h-100">
+                            <div class="ev-img">
+                                <img src="img/gallery/coa-entrepreneurs-meet-2026/coa-entrepreneurs-meet-inauguration-lamp-lighting.jpeg" alt="Minister Roji M. John Inaugurates COA Kerala Vision Convention"
+                                    style="object-position: center 42%;">
+                                <div class="ev-date"><i class="ri-calendar-2-line"></i>
+                                    20 Sep 2026                                </div>
+                            </div>
+                            <div class="ev-body d-flex flex-column flex-grow-1">
+                                <h4><a href="news-details.php?id=1">Minister Roji M. John Inaugurates COA - Kerala Vision Entrepreneurs Convention</a>
+                                </h4>
+                                <div class="ev-meta">
+                                    <div class="ev-mr"><i class="ri-map-pin-line"></i>
+                                        Adlux Convention Centre, Angamaly                                    </div>
+                                </div>
+                                <p class="ev-exc">Higher Education Minister Roji M. John inaugurated the grand event, assuring full government support. Muhammad Shiyas MLA launched &#039;OLT 360&#039; broadband software.</p>
+                                <div class="d-flex align-items-center justify-content-between mt-auto pt-3">
+                                    <span class="text-white-50 text-xs"><i class="ri-image-line"></i>
+                                        22                                        Clippings</span>
+                                    <a href="news-details.php?id=1" class="btn-ev m-0">Read More <i
+                                            class="ri-arrow-right-line"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                            </div>
+        </div>
+    </section>
+</div>
+</section>
+
+<!-- ============================================================  GALLERY  -->
+<section class="s-pad site-white">
+    <div class="container px-lg-0">
+        <div class="row align-items-end mb-4 reveal">
+            <div class="col-12 col-lg">
+                <div class="eyebrow"><span class="cu" data-to="80">0</span>+ Captured
+                    Moments</div>
+                <h2 class="s-title">Photo Gallery</h2>
+                <p class="s-sub">Snapshots from COA Kerala's events, conventions, and milestones.</p>
+            </div>
+            <div class="col-12 col-lg-auto text-center"><a class="btn-va" href="gallery.php"><i
+                        class="ri-gallery-line"></i> <span class="cu" data-to="80">0</span> Photos <i
+                        class="ri-arrow-right-long-line"></i></a>
+            </div>
+        </div>
+        <div id="galleryGrid" class="gal-grid reveal">
+                            <a href="gallery-details.php?album=coa-entrepreneurs-meet-2026" class="g-item reveal in" style="transition-delay:0.00s"
+                    title="COA Entrepreneurs Meet 2026 - Ceremonial Lamp Lighting &amp; Grand Stage Inauguration">
+                    <div class="g-inner">
+                        <img src="img/gallery/coa-entrepreneurs-meet-2026/coa-entrepreneurs-meet-inauguration-lamp-lighting.jpeg" alt="COA Entrepreneurs Meet 2026 - Ceremonial Lamp Lighting &amp; Grand Stage Inauguration" loading="lazy"
+                            style="width:100%; height:100%; object-fit:cover; object-position:center 30%;">
+                        <div class="g-ov">
+                            <div class="g-ov-meta">
+                                <span class="g-cat">COA Entrepreneurs Meet 2026</span>
+                            </div>
+                        </div>
+                    </div>
+                </a>
+                            <a href="gallery-details.php?album=coa-15th-state-convention" class="g-item reveal in" style="transition-delay:0.08s"
+                    title="COA 15th State Convention, Malappuram - Main Convention Stage &amp; Leadership Panel">
+                    <div class="g-inner">
+                        <img src="img/gallery/coa-15th-state-convention/conv-01.jpeg" alt="COA 15th State Convention, Malappuram - Main Convention Stage &amp; Leadership Panel" loading="lazy"
+                            style="width:100%; height:100%; object-fit:cover; object-position:center center;">
+                        <div class="g-ov">
+                            <div class="g-ov-meta">
+                                <span class="g-cat">COA 15th State Convention, Malappuram</span>
+                            </div>
+                        </div>
+                    </div>
+                </a>
+                            <a href="gallery-details.php?album=profit-tusker-awards-2026" class="g-item reveal in" style="transition-delay:0.16s"
+                    title="Kerala Vision Wins Award at Profit Tusker Awards 2026 - Chairman Suresh Kumar P.P. receiving &#039;The Network Titan of India&#039; award from Chief Minister V.D. Satheesan">
+                    <div class="g-inner">
+                        <img src="img/gallery/profit-tusker-awards-2026.jpg" alt="Kerala Vision Wins Award at Profit Tusker Awards 2026 - Chairman Suresh Kumar P.P. receiving &#039;The Network Titan of India&#039; award from Chief Minister V.D. Satheesan" loading="lazy"
+                            style="width:100%; height:100%; object-fit:cover; object-position:center 20%;">
+                        <div class="g-ov">
+                            <div class="g-ov-meta">
+                                <span class="g-cat">Kerala Vision Wins Award at Profit Tusker Awards 2026</span>
+                            </div>
+                        </div>
+                    </div>
+                </a>
+                            <a href="gallery-details.php?album=nh-anwar-media-award-2026" class="g-item reveal in" style="transition-delay:0.24s"
+                    title="N.H. Anwar Media Award 2026 - Trophy Presentation on Stage at Town Hall, Ernakulam">
+                    <div class="g-inner">
+                        <img src="img/gallery/nh-anwar-media-award-2026/award-01.jpg" alt="N.H. Anwar Media Award 2026 - Trophy Presentation on Stage at Town Hall, Ernakulam" loading="lazy"
+                            style="width:100%; height:100%; object-fit:cover; object-position:center 15%;">
+                        <div class="g-ov">
+                            <div class="g-ov-meta">
+                                <span class="g-cat">N.H. Anwar Media Award 2026</span>
+                            </div>
+                        </div>
+                    </div>
+                </a>
+                            <a href="gallery-details.php?album=nh-anwar" class="g-item reveal in" style="transition-delay:0.32s"
+                    title="NH Anwar">
+                    <div class="g-inner">
+                        <img src="img/gallery/nh-anwar/img-01.jpeg" alt="NH Anwar" loading="lazy"
+                            style="width:100%; height:100%; object-fit:cover; object-position:center 22%;">
+                        <div class="g-ov">
+                            <div class="g-ov-meta">
+                                <span class="g-cat">NH Anwar</span>
+                            </div>
+                        </div>
+                    </div>
+                </a>
+                            <a href="gallery-details.php?album=mega-cable-fest" class="g-item reveal in" style="transition-delay:0.40s"
+                    title="Mega Cable Fest - Main Exhibition Hall, Kadavanthra">
+                    <div class="g-inner">
+                        <img src="img/gallery/mega-cable-fest/whatsapp-image-2026-11-10-at-12.51.56-pm-(6).jpeg" alt="Mega Cable Fest - Main Exhibition Hall, Kadavanthra" loading="lazy"
+                            style="width:100%; height:100%; object-fit:cover; object-position:center center;">
+                        <div class="g-ov">
+                            <div class="g-ov-meta">
+                                <span class="g-cat">Mega Cable Fest</span>
+                            </div>
+                        </div>
+                    </div>
+                </a>
+                            <a href="gallery-details.php?album=coa-entrepreneurs-meet-2026" class="g-item reveal in" style="transition-delay:0.48s"
+                    title="COA Entrepreneurs Meet 2026 - Gathering of Delegates &amp; Cable TV Entrepreneurs at Adlux Convention Centre">
+                    <div class="g-inner">
+                        <img src="img/gallery/coa-entrepreneurs-meet-2026/coa-entrepreneurs-meet-adlux-convention-audience.jpeg" alt="COA Entrepreneurs Meet 2026 - Gathering of Delegates &amp; Cable TV Entrepreneurs at Adlux Convention Centre" loading="lazy"
+                            style="width:100%; height:100%; object-fit:cover; object-position:center center;">
+                        <div class="g-ov">
+                            <div class="g-ov-meta">
+                                <span class="g-cat">COA Entrepreneurs Meet 2026</span>
+                            </div>
+                        </div>
+                    </div>
+                </a>
+                            <a href="gallery-details.php?album=coa-15th-state-convention" class="g-item reveal in" style="transition-delay:0.56s"
+                    title="COA 15th State Convention, Malappuram - Ceremonial Flag Hoisting by State President Praveen Mohan">
+                    <div class="g-inner">
+                        <img src="img/gallery/coa-15th-state-convention/conv-05.jpeg" alt="COA 15th State Convention, Malappuram - Ceremonial Flag Hoisting by State President Praveen Mohan" loading="lazy"
+                            style="width:100%; height:100%; object-fit:cover; object-position:center 22%;">
+                        <div class="g-ov">
+                            <div class="g-ov-meta">
+                                <span class="g-cat">COA 15th State Convention, Malappuram</span>
+                            </div>
+                        </div>
+                    </div>
+                </a>
+                            <a href="gallery-details.php?album=mega-cable-fest" class="g-item reveal in" style="transition-delay:0.64s"
+                    title="Mega Cable Fest - GX Group Pavilion">
+                    <div class="g-inner">
+                        <img src="img/gallery/mega-cable-fest/whatsapp-image-2026-11-10-at-12.51.56-pm-(1).jpeg" alt="Mega Cable Fest - GX Group Pavilion" loading="lazy"
+                            style="width:100%; height:100%; object-fit:cover; object-position:center center;">
+                        <div class="g-ov">
+                            <div class="g-ov-meta">
+                                <span class="g-cat">Mega Cable Fest</span>
+                            </div>
+                        </div>
+                    </div>
+                </a>
+                    </div>
+    </div>
+</section>
+
+<!-- ============================================================  CTA  -->
+<section class="section-cta py-24 relative overflow-hidden bg-primary">
+    <div class="absolute inset-0 z-0">
+        <img src="img/home/hero.png" alt="CTA" class="w-full h-full object-cover opacity-10 mix-blend-overlay">
+        <div class="absolute inset-0 bg-gradient-to-t from-primary via-primary/80 to-primary"></div>
+    </div>
+
+    <div class="container relative z-10 text-center reveal">
+        <div class="eyebrow is-centered is-warning mb-6">Join the Movement</div>
+        <h2 class="text-4xl md:text-5xl font-black text-white leading-tight mb-8">
+            Become a Part of Kerala's Strongest <br>Cable Operators Community
+        </h2>
+        <p class="text-lg text-white/60 max-w-2xl mx-auto mb-12">
+            Register as a COA Kerala member — access legal support, technical training, district networks,
+            government liaison, and much more.
+        </p>
+        <div class="flex flex-wrap justify-center gap-4">
+            <button class="btn-cta-w"><i class="ri-user-add-line"></i> Join <span class="cu" data-to="5000">0</span>+
+                Members</button>
+            <!-- <button class="btn-cta-g ms-0"><i class="ri-phone-line"></i> Contact Us</button> -->
+        </div>
+    </div>
+</section>
+</div>
+
+<!-- ============================================================  FOOTER  -->
+<footer class="site-footer px-3 px-lg-0">
+    <div class="container px-lg-0">
+        <div class="row g-4">
+            <div class="col-12 col-md-4 col-lg-3">
+                <div class="ft-logo"><img src="img/logo/logo_coa.png" alt="COA Kerala"
+                        onerror="this.style.display='none'" /></div>
+                <p class="ft-tag">CABLE TV OPERATORS ASSOCIATION — uniting and empowering small-scale cable
+                    operators
+                    across all 14 districts for over 25 years.</p>
+                <div class="ft-soc">
+                    <a target="_blank" href="https://www.facebook.com/coa.member.50/" class="ft-sb" target="_blank"><i
+                            class="ri-facebook-fill"></i></a>
+                    <!-- <a target="_blank" href="#" class="ft-sb"><i class="ri-twitter-x-line"></i></a> -->
+                    <!-- <a target="_blank" href="#" class="ft-sb"><i class="ri-youtube-line"></i></a> -->
+                    <!-- <a target="_blank" href="#" class="ft-sb"><i class="ri-whatsapp-line"></i></a> -->
+                    <a target="_blank" href="https://www.instagram.com/coakerala2.0/?hl=en" class="ft-sb"><i
+                            class="ri-instagram-line"></i></a>
+                </div>
+            </div>
+            <div class="col-6 col-md-2 col-lg-2">
+                <h4 class="ft-h">Quick Links</h4>
+                <ul class="ft-links">
+                    <li><a href="index.php"><i class="ri-arrow-right-s-line"></i>Home</a></li>
+                    <li><a href="about.php"><i class="ri-arrow-right-s-line"></i>About Us</a></li>
+                    <li><a href="our-team.php"><i class="ri-arrow-right-s-line"></i>Our Team</a></li>
+                    <li><a href="contact.php"><i class="ri-arrow-right-s-line"></i>Contact Us</a></li>
+                </ul>
+            </div>
+            <div class="col-6 col-md-2 col-lg-2">
+                <h4 class="ft-h">Activities</h4>
+                <ul class="ft-links">
+                    <li><a href="news.php"><i class="ri-arrow-right-s-line"></i>Newspaper & Media</a></li>
+                    <li><a href="gallery.php"><i class="ri-arrow-right-s-line"></i>Gallery</a></li>
+                    <li><a target="_blank" href="https://kccl.tv/"><i class="ri-arrow-right-s-line"></i>KCCL TV</a></li>
+                    <li><a target="_blank" href="#"><i class="ri-arrow-right-s-line"></i>KVBL</a></li>
+                </ul>
+            </div>
+            <div class="col-6 col-md-2 col-lg-2">
+                <h4 class="ft-h">Information</h4>
+                <ul class="ft-links">
+                    <li><a href="channel-list.php"><i class="ri-arrow-right-s-line"></i>Channel List</a></li>
+                    <li><a href="trai-regulations.php"><i class="ri-arrow-right-s-line"></i>TRAI Regulations</a></li>
+                    <li><a href="downloads.php"><i class="ri-arrow-right-s-line"></i>Downloads</a></li>
+                    <li><a href="faq.php"><i class="ri-arrow-right-s-line"></i>FAQs</a></li>
+                </ul>
+            </div>
+            <div class="col-12 col-md-4 col-lg-3">
+                <h4 class="ft-h">Contact Us</h4>
+                <div class="ft-con">
+                    <div class="ft-ico"><i class="ri-map-pin-2-line"></i></div>
+                    <div class="ft-txt">COA Bhavan, 4th cross Road, Thoundayil Lane,<br />Opp. CP Plus Security
+                        Solutions, Panampilly Nagar, Cochin – 682036</div>
+                </div>
+                <div class="ft-con">
+                    <div class="ft-ico"><i class="ri-phone-line"></i></div>
+                    <div class="ft-txt"><a href="tel:8086897003" style="color: inherit; text-decoration: none;">
+                            8086897003</a></div>
+                </div>
+                <div class="ft-con">
+                    <div class="ft-ico"><i class="ri-mail-line"></i></div>
+                    <div class="ft-txt"><a href="/cdn-cgi/l/email-protection#3e5d515f555b4c5f525f7e56514a535f5752105d5153" style="color: inherit; text-decoration: none;"><span class="__cf_email__" data-cfemail="ef8c808e848a9d8e838eaf87809b828e8683c18c8082">[email&#160;protected]</span></a></div>
+                </div>
+                <!-- <div class="ft-con">
+                    <div class="ft-ico"><i class="ri-global-line"></i></div>
+                    <div class="ft-txt">www.coakerala.org</div>
+                </div> -->
+            </div>
+        </div>
+        <div class="ft-btm">
+            <div class="ft-copy">© 2026 CABLE TV OPERATORS ASSOCIATION. All rights
+                reserved.
+            </div>
+            <div class="ft-btm-links"><a href="#">Privacy Policy</a><a href="#">Terms of Use</a><a href="#">Sitemap</a>
+            </div>
+        </div>
+    </div>
+</footer>
+
+<button class="scroll-top" id="scrollTop" title="Back to top"><i class="ri-arrow-up-line"></i></button>
+
+<!-- ============================================================  CHANGE PASSWORD MODAL  -->
+<div class="modal fade cp-modal" id="changePasswordModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content cp-modal-content">
+            <button type="button" class="cp-modal-close" data-bs-dismiss="modal"><i class="ri-close-line"></i></button>
+
+            <div class="cp-modal-header">
+                <div class="cp-modal-op">
+                    <div class="cp-modal-op-icon">
+                        <i class="ri-shield-keyhole-fill"></i>
+                    </div>
+                    <div>
+                        <div class="d-float-center">
+                            <span class="cp-modal-op-label">Account Security</span>
+                        </div>
+                        <span class="cp-modal-op-name">Change Password</span>
+                    </div>
+                </div>
+                <!-- <p class="cp-modal-sub">Ensure your account is using a strong, secure password complying with company
+                    and regulatory standards.</p> -->
+            </div>
+
+            <div class="cp-modal-body">
+                <form action="#" method="POST" id="cpForm">
+                    <div class="cp-input-group">
+                        <label class="cp-label">Current Password</label>
+                        <div class="cp-input-wrap">
+                            <i class="ri-key-line cp-input-icon"></i>
+                            <input type="password" class="cp-input" placeholder="Enter current password" required>
+                        </div>
+                    </div>
+
+                    <div class="cp-input-group">
+                        <label class="cp-label">New Password</label>
+                        <div class="cp-input-wrap">
+                            <i class="ri-lock-unlock-line cp-input-icon"></i>
+                            <input type="password" class="cp-input" placeholder="Enter new password" required>
+                        </div>
+                    </div>
+
+                    <div class="cp-input-group mb-4">
+                        <label class="cp-label">Confirm Password</label>
+                        <div class="cp-input-wrap">
+                            <i class="ri-lock-password-line cp-input-icon"></i>
+                            <input type="password" class="cp-input" placeholder="Confirm new password" required>
+                        </div>
+                    </div>
+
+                    <!-- Guidelines -->
+                    <!-- <div class="cp-guidelines">
+                        <h5 class="cp-guide-title"><i class="ri-shield-check-fill text-success"></i> Security
+                            Requirements</h5>
+                        <ul class="cp-guide-list">
+                            <li>
+                                <span class="cp-badge badge-company">Company Policy</span>
+                                Must be at least 8 characters long, containing a mix of letters, numbers, and symbols.
+                            </li>
+                            <li>
+                                <span class="cp-badge badge-regulatory">Regulatory Compliance</span>
+                                Complies with the NTO 3.0 Cybersecurity Framework for protecting consumer broadcast data
+                                and unauthorized billing access.
+                            </li>
+                        </ul>
+                    </div> -->
+
+                    <button type="submit" class="cp-btn-submit">
+                        Update Password <i class="ri-arrow-right-line"></i>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+
+<!-- ============================================================  SCRIPTS  -->
+<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/js/bootstrap.bundle.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+<script>
+
+    // ── News Ticker ──
+    (function () {
+        const bar = document.getElementById('newsTicker');
+        const track = document.getElementById('tickerTrack');
+        const close = document.getElementById('tickerClose');
+
+        // Pause marquee on hover
+        if (track) {
+            track.addEventListener('mouseenter', () => track.style.animationPlayState = 'paused');
+            track.addEventListener('mouseleave', () => track.style.animationPlayState = 'running');
+        }
+
+        // Dismiss button
+        if (close && bar) {
+            close.addEventListener('click', () => {
+                bar.style.transition = 'max-height 0.35s ease, opacity 0.25s ease';
+                bar.style.opacity = '0';
+                bar.style.maxHeight = '0';
+                setTimeout(() => bar.remove(), 380);
+            });
+        }
+    })();
+
+    /* ── STICKY HEADER + SCROLL TOP SHOW ── */
+    $(window).on('scroll.hdr', function () {
+        var s = $(this).scrollTop();
+        $('#siteHeader').toggleClass('scrolled', s > 55);
+        $('#scrollTop').toggleClass('show', s > 380);
+    });
+
+    /* ── SCROLL TOP ── */
+    $('#scrollTop').on('click', function () {
+        $('html,body').animate({ scrollTop: 0 }, 440);
+    });
+
+    /* ── MOBILE DRAWER TOGGLE ── */
+    $('#mobTog').on('click', function () {
+        var $d = $('#mobDrawer');
+        var opening = !$d.hasClass('open');
+        $d.toggleClass('open', opening);
+        $(this).html(opening ? '<i class="ri-close-line"></i>' : '<i class="ri-menu-line"></i>');
+    });
+
+    /* ── MOBILE SUB-MENUS ── */
+    $(document).on('click', '.mob-lnk[data-sub]', function () {
+        var id = $(this).data('sub');
+        var $s = $('#' + id);
+        var was = $s.hasClass('open');
+        $('.mob-sub').removeClass('open');
+        $('.mob-lnk[data-sub] > i').removeClass('ri-arrow-up-s-line').addClass('ri-arrow-down-s-line');
+        if (!was) {
+            $s.addClass('open');
+            $(this).find('> i').removeClass('ri-arrow-down-s-line').addClass('ri-arrow-up-s-line');
+        }
+    });
+
+    /* ── SEARCH OVERLAY ── */
+    function openSearch() {
+        $('#searchOverlay').addClass('open');
+        $('body').css('overflow', 'hidden');
+        setTimeout(function () { $('#searchInput').focus(); }, 180);
+    }
+    function closeSearch() {
+        $('#searchOverlay').removeClass('open');
+        $('body').css('overflow', '');
+    }
+    $('#searchToggleDesk, #searchToggleMob').on('click', openSearch);
+    $('#searchClose').on('click', closeSearch);
+    $('#searchOverlay').on('click', function (e) {
+        if ($(e.target).is('#searchOverlay')) closeSearch();
+    });
+    $('#searchGo').on('click', function () {
+        var q = $('#searchInput').val().trim();
+        if (q) {
+            closeSearch();
+            window.location.href = 'result.php?q=' + encodeURIComponent(q);
+        }
+    });
+    $('#searchInput').on('keydown', function (e) {
+        if (e.key === 'Enter') $('#searchGo').trigger('click');
+    });
+    $(document).on('keydown', function (e) {
+        if (e.key === 'Escape') closeSearch();
+    });
+
+    /* ── LOGIN BUTTONS ── */
+    $('#deskLoginBtn, #mobLoginBtn').on('click', function () {
+        alert('Login — connect to your authentication page.');
+    });
+
+    /* ── CHANNEL TABS ── */
+    var chData = {
+        local: [
+            { n: 'NCV Ponnani', r: 'Malappuram', img: 'img/home/noc.png' },
+            { n: 'TCV Tirur', r: 'Malappuram', img: 'img/home/noc.png' },
+            { n: 'CNET Neeleswaram', r: 'Kasaragod', img: 'img/channels/cnet.png' },
+            { n: 'WE 1 Palakkad', r: 'Palakkad', img: 'img/home/noc.png' },
+            { n: 'Kochi City TV', r: 'Ernakulam', img: 'img/home/noc.png' },
+            { n: 'Kozhikode TV', r: 'Kozhikode', img: 'img/home/noc.png' }
+        ],
+        district: [
+            { n: 'Kerala Vision Thrissur', r: 'Thrissur', img: 'img/home/news_collage.png' },
+            { n: 'Kasaragod Vision', r: 'Kasaragod', img: 'img/home/news_collage.png' },
+            { n: 'Trivandrum Metro', r: 'Thiruvananthapuram', img: 'img/home/news_collage.png' },
+            { n: 'Calicut Vision', r: 'Kozhikode', img: 'img/home/news_collage.png' },
+            { n: 'Kannur District TV', r: 'Kannur', img: 'img/home/news_collage.png' },
+            { n: 'Alappuzha Cable', r: 'Alappuzha', img: 'img/home/news_collage.png' }
+        ],
+        national: [
+            { n: 'Kerala Vision', r: 'Pan Kerala', img: 'img/channels/banner1.png' },
+            { n: 'KCCL Digital', r: 'All Districts', img: 'img/home/hero.png' },
+            { n: 'Asianet', r: 'National', img: 'img/channels/banner1.png' },
+            { n: 'Surya TV', r: 'National', img: 'img/channels/banner1.png' },
+            { n: 'Mazhavil Manorama', r: 'National', img: 'img/channels/banner1.png' },
+            { n: 'Flowers TV', r: 'National', img: 'img/channels/banner1.png' }
+        ]
+    };
+    function renderCh(tab) {
+        var html = (chData[tab] || []).map(function (c, i) {
+            return '<div class="col-6 col-sm-4 col-md-3 col-lg-2">'
+                + '<div class="ch-card" style="animation:fadeUp .35s ' + (i * .055) + 's both">'
+                + '<div class="ch-logo"><img src="' + c.img + '" alt="' + c.n + '"><div class="ch-live"><span></span>LIVE</div></div>'
+                + '<div class="ch-name">' + c.n + '</div><div class="ch-reg">' + c.r + '</div>'
+                + '</div></div>';
+        }).join('');
+        $('#channelGrid').html('<div class="row g-3">' + html + '</div>');
+    }
+    $(document).on('click', '.ch-tab', function () {
+        $('.ch-tab').removeClass('active');
+        $(this).addClass('active');
+        renderCh($(this).data('tab'));
+    });
+    renderCh('local');
+
+    /* ── INTERSECTION OBSERVER REVEAL ── */
+    const revealObserver = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                entry.target.classList.add('in');
+                if (entry.target.classList.contains('reveal-left')) entry.target.classList.add('in');
+                if (entry.target.classList.contains('reveal-right')) entry.target.classList.add('in');
+
+                // Trigger count up if this is the stats strip or contains count-up elements
+                const counters = entry.target.querySelectorAll('.cu');
+                if (counters.length > 0) {
+                    counters.forEach(counter => animateCounter(counter));
+                }
+                // revealObserver.unobserve(entry.target); // Optional: stop observing after reveal
+            }
+        });
+    }, { threshold: 0.15 });
+
+    document.querySelectorAll('.reveal, .reveal-left, .reveal-right').forEach(el => {
+        revealObserver.observe(el);
+    });
+
+    /* ── MODERN COUNT UP ── */
+    function animateCounter(el) {
+        if (el.dataset.counted === 'true') return;
+        el.dataset.counted = 'true';
+
+        const target = parseInt(el.dataset.to, 10);
+        if (isNaN(target)) return;
+        const duration = 2000;
+        const startTime = performance.now();
+
+        function update(currentTime) {
+            const elapsed = currentTime - startTime;
+            const progress = Math.min(elapsed / duration, 1);
+
+            // Ease out cubic
+            const easeProgress = 1 - Math.pow(1 - progress, 3);
+            const currentCount = Math.floor(easeProgress * target);
+
+            const isYear = target >= 1900 && target <= 2100;
+            el.innerText = isYear ? currentCount : currentCount.toLocaleString();
+
+            if (progress < 1) {
+                requestAnimationFrame(update);
+            } else {
+                el.innerText = isYear ? target : target.toLocaleString();
+            }
+        }
+
+        requestAnimationFrame(update);
+    }
+
+    // Trigger for elements already in view
+    setTimeout(() => {
+        document.querySelectorAll('.reveal.in .cu').forEach(el => animateCounter(el));
+    }, 500);
+
+</script>
+</body>
+
+</html><script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.9.0/slick.min.js"></script>
+<script>
+    $(function () {
+
+        // ── Hero Slider ──
+        const urlSlide = parseInt(new URLSearchParams(window.location.search).get('slide')) || 0;
+        $('.hero-slider').slick({
+            initialSlide: urlSlide,
+            dots: true,
+            infinite: true,
+            speed: 800,
+            autoplay: false,
+            autoplaySpeed: 3000,
+            arrows: true,
+            pauseOnHover: true,
+            fade: true,
+            adaptiveHeight: false,
+            cssEase: 'linear',
+            prevArrow: '<button type="button" class="slick-prev"><i class="ri-arrow-left-s-line"></i></button>',
+            nextArrow: '<button type="button" class="slick-next"><i class="ri-arrow-right-s-line"></i></button>',
+            responsive: [
+                {
+                    breakpoint: 991,
+                    settings: {
+                        arrows: false,
+                        dots: true
+                    }
+                }
+            ]
+        });
+
+        // ── Leadership Card Close Button ──
+        $(document).on('click', '.section-leadership .leader-overlay-close', function (e) {
+            e.preventDefault();
+            e.stopPropagation();
+            const $card = $(this).closest('.leader-card-modern');
+            $card.removeClass('is-active').addClass('is-dismissed');
+        });
+
+        // ── Leadership Card Click/Tap Toggle ──
+        $('.leader-card-modern').on('click', function (e) {
+            if ($(e.target).closest('.leader-overlay-close').length) {
+                return;
+            }
+            const wasActive = $(this).hasClass('is-active') && !$(this).hasClass('is-dismissed');
+            $('.leader-card-modern').removeClass('is-active is-dismissed');
+            if (!wasActive) {
+                $(this).addClass('is-active');
+            }
+        });
+
+        // Clear dismissed state on mouseleave so hover can reopen when mouse returns
+        $('.leader-card-modern').on('mouseleave', function () {
+            $(this).removeClass('is-dismissed');
+        });
+
+        // Click outside closes active card
+        $(document).on('click', function (e) {
+            if (!$(e.target).closest('.leader-card-modern').length) {
+                $('.leader-card-modern').removeClass('is-active is-dismissed');
+            }
+        });
+
+        // Keyboard accessibility (Enter / Space to toggle)
+        $('.leader-card-modern').on('keydown', function (e) {
+            if (e.key === 'Enter' || e.key === ' ') {
+                e.preventDefault();
+                $(this).trigger('click');
+            }
+        });
+    });
+</script>
