@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-20T12:59:40.643Z",
+ "updatedAt": "2026-12-21T13:22:50.397Z",
  "logos": {
   "360.ru": {
    "file": "logos/360.ru.png",
@@ -836,11 +836,6 @@
    "source": "https://i.imgur.com/yY39nMg.png",
    "bytes": 77835
   },
-  "Sportivnyy.ru": {
-   "file": "logos/Sportivnyy.ru.png",
-   "source": "https://i.imgur.com/ujS6mMo.png",
-   "bytes": 18759
-  },
   "StarCinema.ru": {
    "file": "logos/StarCinema.ru.png",
    "source": "https://i.imgur.com/5sis895.png",
@@ -1581,11 +1576,6 @@
    "source": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_ABP_ANANDA/images/LOGO_HD/image.png",
    "bytes": 11580
   },
-  "AFTV.us": {
-   "file": "logos/AFTV.us.png",
-   "source": "https://i.imgur.com/UoiUwFj.png",
-   "bytes": 38153
-  },
   "AFV.us": {
    "file": "logos/AFV.us.png",
    "source": "https://i.imgur.com/TOB9vmW.png",
@@ -1655,11 +1645,6 @@
    "file": "logos/ACTV.be.png",
    "source": "https://files.catbox.moe/8v2y8m.png",
    "bytes": 15295
-  },
-  "ATL26.us": {
-   "file": "logos/ATL26.us.png",
-   "source": "https://i.imgur.com/s4fqNMt.png",
-   "bytes": 4005
   },
   "AT5.nl": {
    "file": "logos/AT5.nl.png",
@@ -6341,11 +6326,6 @@
    "source": "https://i.imgur.com/GadfTwF.png",
    "bytes": 23642
   },
-  "DongNaiTV2.vn": {
-   "file": "logos/DongNaiTV2.vn.png",
-   "source": "https://i.imgur.com/tNKPSkO.png",
-   "bytes": 57819
-  },
   "DragonTVInternational.cn": {
    "file": "logos/DragonTVInternational.cn.png",
    "source": "https://i.imgur.com/WqM6xnF.png",
@@ -7301,11 +7281,6 @@
    "source": "https://i.ibb.co/crxz0fd/yfgc-hearder-logo.png",
    "bytes": 7473
   },
-  "FGTV.us": {
-   "file": "logos/FGTV.us.png",
-   "source": "https://i.imgur.com/RXFmzVY.png",
-   "bytes": 80796
-  },
   "FITE247.us": {
    "file": "logos/FITE247.us.png",
    "source": "https://i.imgur.com/ESV6qgH.png",
@@ -8106,11 +8081,6 @@
    "source": "https://i.imgur.com/3yZyaCm.png",
    "bytes": 16829
   },
-  "GillettePublicAccessTelevisionChannel190.us": {
-   "file": "logos/GillettePublicAccessTelevisionChannel190.us.jpg",
-   "source": "https://yt3.googleusercontent.com/ytc/AGIKgqMoPQ32FU8R2lR71LXhYrC3tCHfjJEXcm6E9PEO=s176-c-k-c0x00ffffff-no-rj",
-   "bytes": 11590
-  },
   "GloboTV.hu": {
    "file": "logos/GloboTV.hu.png",
    "source": "https://i.imgur.com/PJ4c4jq.png",
@@ -8141,20 +8111,10 @@
    "source": "https://i.imgur.com/UWkHErt.png",
    "bytes": 38693
   },
-  "GillettePublicAccessTelevisionChannel189.us": {
-   "file": "logos/GillettePublicAccessTelevisionChannel189.us.jpg",
-   "source": "https://yt3.googleusercontent.com/ytc/AGIKgqMoPQ32FU8R2lR71LXhYrC3tCHfjJEXcm6E9PEO=s176-c-k-c0x00ffffff-no-rj",
-   "bytes": 11590
-  },
   "GloobWeb.br": {
    "file": "logos/GloobWeb.br.png",
    "source": "https://i.ibb.co/wrQZXZ01/C-pia-de-Blue-Modern-Simple-Logo.png",
    "bytes": 40347
-  },
-  "GillettePublicAccessTelevisionChannel192.us": {
-   "file": "logos/GillettePublicAccessTelevisionChannel192.us.jpg",
-   "source": "https://yt3.googleusercontent.com/ytc/AGIKgqMoPQ32FU8R2lR71LXhYrC3tCHfjJEXcm6E9PEO=s176-c-k-c0x00ffffff-no-rj",
-   "bytes": 11590
   },
   "GoUSATV.us": {
    "file": "logos/GoUSATV.us.png",
@@ -8531,20 +8491,10 @@
    "source": "https://i.imgur.com/PAw36qJ.png",
    "bytes": 13289
   },
-  "HarbinComprehensiveNewsChannel.cn": {
-   "file": "logos/HarbinComprehensiveNewsChannel.cn.jpg",
-   "source": "https://www.tvchinese.net/uploads/tv/haerbin.jpg",
-   "bytes": 12701
-  },
   "HappyKids.us": {
    "file": "logos/HappyKids.us.png",
    "source": "https://i.imgur.com/cPrUCFw.png",
    "bytes": 92612
-  },
-  "HarbinMovieChannel.cn": {
-   "file": "logos/HarbinMovieChannel.cn.jpg",
-   "source": "https://www.tvchinese.net/uploads/tv/haerbin.jpg",
-   "bytes": 12701
   },
   "HappyDays.us": {
    "file": "logos/HappyDays.us.png",
@@ -9486,20 +9436,10 @@
    "source": "https://i.imgur.com/Spu4s89.png",
    "bytes": 164660
   },
-  "KOCTChannel19.us": {
-   "file": "logos/KOCTChannel19.us.png",
-   "source": "https://i.imgur.com/6C71KwP.png",
-   "bytes": 172441
-  },
   "KPVMLD251.us": {
    "file": "logos/KPVMLD251.us.png",
    "source": "https://i.imgur.com/dGoQ88j.png",
    "bytes": 128992
-  },
-  "KOCTChannel18.us": {
-   "file": "logos/KOCTChannel18.us.png",
-   "source": "https://i.imgur.com/6C71KwP.png",
-   "bytes": 172441
   },
   "KSCE383.us": {
    "file": "logos/KSCE383.us.png",
@@ -9755,11 +9695,6 @@
    "file": "logos/KnowledgeNetwork.ca.png",
    "source": "https://i.imgur.com/VfofmZZ.png",
    "bytes": 17964
-  },
-  "KordiaTV.nz": {
-   "file": "logos/KordiaTV.nz.png",
-   "source": "https://i.imgur.com/BQ0qWzX.png",
-   "bytes": 23239
   },
   "KoreanCentralTelevision.kp": {
    "file": "logos/KoreanCentralTelevision.kp.png",
@@ -12105,11 +12040,6 @@
    "file": "logos/OXIRTV.ir.png",
    "source": "https://i.imgur.com/MGMhUDx.png",
    "bytes": 21841
-  },
-  "OasisTV.co": {
-   "file": "logos/OasisTV.co.png",
-   "source": "https://i.imgur.com/VKYzFpZ.png",
-   "bytes": 6106
   },
   "ObozrevatelTV.ua": {
    "file": "logos/ObozrevatelTV.ua.png",
@@ -15346,11 +15276,6 @@
    "source": "https://i.imgur.com/duwc8E8.png",
    "bytes": 12410
   },
-  "StingrayRockAlternative.ca": {
-   "file": "logos/StingrayRockAlternative.ca.png",
-   "source": "https://i.imgur.com/mt8ulVX.png",
-   "bytes": 12282
-  },
   "StingrayPopAdult.ca": {
    "file": "logos/StingrayPopAdult.ca.png",
    "source": "https://i.imgur.com/H2ugC9L.png",
@@ -17826,11 +17751,6 @@
    "source": "https://jiotvimages.cdn.jio.com/dare_images/images/Unique_Tv.png",
    "bytes": 27492
   },
-  "UnionTV.py": {
-   "file": "logos/UnionTV.py.png",
-   "source": "https://i.imgur.com/No9YzNC.png",
-   "bytes": 6407
-  },
   "UniquelyThai.vn": {
    "file": "logos/UniquelyThai.vn.png",
    "source": "https://i.imgur.com/cTSDB8O.png",
@@ -18785,11 +18705,6 @@
    "file": "logos/YumaChannel73.us.png",
    "source": "https://i.imgur.com/QsFBCWv.png",
    "bytes": 14597
-  },
-  "Yuma77.us": {
-   "file": "logos/Yuma77.us.png",
-   "source": "https://i.imgur.com/KBriwwj.png",
-   "bytes": 28438
   },
   "YumaChannel72.us": {
    "file": "logos/YumaChannel72.us.png",
@@ -27886,11 +27801,6 @@
    "source": "https://i.imgur.com/mzc1nJS.png",
    "bytes": 27951
   },
-  "OndaCadiz.es": {
-   "file": "logos/OndaCadiz.es.png",
-   "source": "https://i.imgur.com/sOBMnby.png",
-   "bytes": 65419
-  },
   "PhillyCAM.us": {
    "file": "logos/PhillyCAM.us.png",
    "source": "https://i.imgur.com/ENOr31n.png",
@@ -29286,11 +29196,6 @@
    "source": "https://upload.wikimedia.org/wikipedia/en/thumb/5/54/TMC_logo.svg/960px-TMC_logo.svg.png",
    "bytes": 21244
   },
-  "TTN24.in": {
-   "file": "logos/TTN24.in.png",
-   "source": "https://jiotvimages.cdn.jio.com/dare_images/images/TTN24.png",
-   "bytes": 18115
-  },
   "TheQIndia.us": {
    "file": "logos/TheQIndia.us.png",
    "source": "https://i.imgur.com/VYrpCEN.png",
@@ -29911,11 +29816,6 @@
    "source": "https://i.imgur.com/KWvVLhc.png",
    "bytes": 9874
   },
-  "ArkTV.ug": {
-   "file": "logos/ArkTV.ug.png",
-   "source": "https://i.imgur.com/yCHNZXD.png",
-   "bytes": 6753
-  },
   "BukeddeTV1.ug": {
    "file": "logos/BukeddeTV1.ug.png",
    "source": "https://i.imgur.com/HFq5QlJ.png",
@@ -30101,11 +30001,6 @@
    "source": "https://i.imgur.com/Nw2R7Dq.png",
    "bytes": 18111
   },
-  "AsiriTV.pe": {
-   "file": "logos/AsiriTV.pe.png",
-   "source": "https://i.imgur.com/7bGVFBa.png",
-   "bytes": 110607
-  },
   "AtlantaChannel.us": {
    "file": "logos/AtlantaChannel.us.png",
    "source": "https://i.imgur.com/MOGQAns.png",
@@ -30240,11 +30135,6 @@
    "file": "logos/CineStarActionBulgaria.bg.png",
    "source": "https://i.imgur.com/bTf7A9J.png",
    "bytes": 27266
-  },
-  "CoolChannel.th": {
-   "file": "logos/CoolChannel.th.png",
-   "source": "https://i.imgur.com/MU4E0A7.png",
-   "bytes": 8089
   },
   "DishaTV.in": {
    "file": "logos/DishaTV.in.png",
@@ -30466,11 +30356,6 @@
    "source": "https://web02.antik.sk/assets/img/channels/8633c8fea7eb3d31d85dc1098c07538f.svg",
    "bytes": 5846
   },
-  "LollywoodHDTV.cd": {
-   "file": "logos/LollywoodHDTV.cd.png",
-   "source": "https://i.imgur.com/fQhrsdr.png",
-   "bytes": 8721
-  },
   "Muzhskoy.ru": {
    "file": "logos/Muzhskoy.ru.png",
    "source": "https://i.imgur.com/xyztpBf.png",
@@ -30601,11 +30486,6 @@
    "source": "https://i.postimg.cc/pd0kmDgK/Animal-Planet-Logo-PNG12.png",
    "bytes": 5760
   },
-  "Canal8Sincelejo.co": {
-   "file": "logos/Canal8Sincelejo.co.png",
-   "source": "https://i.imgur.com/6lAA8lL.png",
-   "bytes": 18864
-  },
   "Canal7TalangaVision.hn": {
    "file": "logos/Canal7TalangaVision.hn.png",
    "source": "https://i.ibb.co/0cqcyz4/Logo-2020-azul-El-lider-de-la-zona.png",
@@ -30696,11 +30576,6 @@
    "source": "https://i.imgur.com/VEYhkDq.png",
    "bytes": 15970
   },
-  "TeleDominicanaTV.do": {
-   "file": "logos/TeleDominicanaTV.do.png",
-   "source": "https://dominicanchannels.com/wp-content/uploads/teledominicana.png",
-   "bytes": 44913
-  },
   "VinhLongTV5.vn": {
    "file": "logos/VinhLongTV5.vn.png",
    "source": "https://raw.githubusercontent.com/HaNoiIPTV/HaNoiIPTV.m3u/refs/heads/master/Truy%E1%BB%81n%20h%C3%ACnh%20V%C4%A9nh%20Long%205%20HD.png",
@@ -30751,11 +30626,6 @@
    "source": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/96/E%21_Logo_2012.svg/500px-E%21_Logo_2012.svg.png",
    "bytes": 107105
   },
-  "FrankenFernsehen.de": {
-   "file": "logos/FrankenFernsehen.de.png",
-   "source": "https://i.imgur.com/3pGGLLD.png",
-   "bytes": 10852
-  },
   "KarcagTV.hu": {
    "file": "logos/KarcagTV.hu.png",
    "source": "https://i.imgur.com/QcrVj3Q.png",
@@ -30771,11 +30641,6 @@
    "source": "https://i.imgur.com/auW6Ve1.png",
    "bytes": 44427
   },
-  "MunchenTV.de": {
-   "file": "logos/MunchenTV.de.png",
-   "source": "https://i.imgur.com/lt7xNWW.png",
-   "bytes": 46942
-  },
   "NewsNation81.in": {
    "file": "logos/NewsNation81.in.png",
    "source": "https://jiotvimages.cdn.jio.com/dare_images/images/News_Nation_81.png",
@@ -30785,11 +30650,6 @@
    "file": "logos/ORFIII.at.png",
    "source": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/ORF_III_Logo_Monochrom.svg/960px-ORF_III_Logo_Monochrom.svg.png",
    "bytes": 25620
-  },
-  "OberpfalzTV.de": {
-   "file": "logos/OberpfalzTV.de.png",
-   "source": "https://i.imgur.com/ISI5KDd.png",
-   "bytes": 11449
   },
   "PearTV.in": {
    "file": "logos/PearTV.in.png",
@@ -30816,25 +30676,10 @@
    "source": "https://i.imgur.com/Yd7JOxr.png",
    "bytes": 11811
   },
-  "TVMainfranken.de": {
-   "file": "logos/TVMainfranken.de.png",
-   "source": "https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/logos/tv/tvmainfranken.png",
-   "bytes": 4919
-  },
-  "TVOberfranken.de": {
-   "file": "logos/TVOberfranken.de.png",
-   "source": "https://i.imgur.com/tjD9fX2.png",
-   "bytes": 49275
-  },
   "TV2.my": {
    "file": "logos/TV2.my.png",
    "source": "https://i.imgur.com/LGEdeyJ.png",
    "bytes": 28443
-  },
-  "TVA.de": {
-   "file": "logos/TVA.de.png",
-   "source": "https://i.imgur.com/Gg6d4Jb.png",
-   "bytes": 27857
   },
   "TVes.ve": {
    "file": "logos/TVes.ve.png",
@@ -31020,11 +30865,6 @@
    "file": "logos/TahaTV.lb.png",
    "source": "https://i.imgur.com/hdsrxvX.png",
    "bytes": 6341
-  },
-  "TelewizjaLuban.pl": {
-   "file": "logos/TelewizjaLuban.pl.jpg",
-   "source": "https://i.imgur.com/t2BGp0G.jpeg",
-   "bytes": 7940
   },
   "TomSingsTV.us": {
    "file": "logos/TomSingsTV.us.jpg",
@@ -31695,11 +31535,6 @@
    "file": "logos/DesheBidesheTV.ca.png",
    "source": "https://i.imgur.com/Ek1Ohj6.png",
    "bytes": 8596
-  },
-  "EspoirTV.cd": {
-   "file": "logos/EspoirTV.cd.jpg",
-   "source": "https://i.imgur.com/sBsAHqb.jpeg",
-   "bytes": 7763
   },
   "France2.fr": {
    "file": "logos/France2.fr.png",
@@ -32621,11 +32456,6 @@
    "source": "https://i.imgur.com/hROcepe.png",
    "bytes": 37327
   },
-  "RLPROTV.cd": {
-   "file": "logos/RLPROTV.cd.jpg",
-   "source": "https://i.imgur.com/PIBtCEN.jpeg",
-   "bytes": 18959
-  },
   "SemnanTV.ir": {
    "file": "logos/SemnanTV.ir.png",
    "source": "https://upload.wikimedia.org/wikipedia/fa/3/35/Semnan_TV.png",
@@ -32680,11 +32510,6 @@
    "file": "logos/BeninWebTV.bj.png",
    "source": "https://i.imgur.com/CYy4n0N.png",
    "bytes": 1910
-  },
-  "Canal12Valledupar.co": {
-   "file": "logos/Canal12Valledupar.co.png",
-   "source": "https://i.imgur.com/2xqMZrE.png",
-   "bytes": 207127
   },
   "EkamraBharatOdia.in": {
    "file": "logos/EkamraBharatOdia.in.png",
@@ -32896,35 +32721,15 @@
    "source": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/American_Heroes_Channel_logo.svg/960px-American_Heroes_Channel_logo.svg.png",
    "bytes": 39386
   },
-  "AnimalPlanet.us": {
-   "file": "logos/AnimalPlanet.us.png",
-   "source": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/2018_Animal_Planet_logo.svg/960px-2018_Animal_Planet_logo.svg.png",
-   "bytes": 26889
-  },
   "Avers.ua": {
    "file": "logos/Avers.ua.png",
    "source": "https://i.imgur.com/rHHz94D.png",
    "bytes": 14317
   },
-  "BigTenNetwork.us": {
-   "file": "logos/BigTenNetwork.us.png",
-   "source": "https://upload.wikimedia.org/wikipedia/en/thumb/3/39/Big_Ten_Network_Logo.svg/960px-Big_Ten_Network_Logo.svg.png",
-   "bytes": 26117
-  },
-  "Bounce.us": {
-   "file": "logos/Bounce.us.png",
-   "source": "https://i.imgur.com/Uk20GSV.png",
-   "bytes": 11798
-  },
   "CMalayalamTV.ca": {
    "file": "logos/CMalayalamTV.ca.png",
    "source": "https://i.imgur.com/rpg0bQA.png",
    "bytes": 60149
-  },
-  "CMT.us": {
-   "file": "logos/CMT.us.png",
-   "source": "https://i.imgur.com/S7DOpdY.png",
-   "bytes": 47583
   },
   "Canal11delaCosta.ar": {
    "file": "logos/Canal11delaCosta.ar.jpg",
@@ -32935,11 +32740,6 @@
    "file": "logos/BoricuaTV.pr.png",
    "source": "https://files.catbox.moe/8zbll9.png",
    "bytes": 143724
-  },
-  "DerTV.uk": {
-   "file": "logos/DerTV.uk.jpg",
-   "source": "https://raw.githubusercontent.com/songwenhui239/Songwenhui239/refs/heads/main/Der%20TV.jpeg",
-   "bytes": 22466
   },
   "E.us": {
    "file": "logos/E.us.jpg",
@@ -32975,11 +32775,6 @@
    "file": "logos/HamedanTV.ir.png",
    "source": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/97/IRIB_Hamadan_tv.svg/960px-IRIB_Hamadan_tv.svg.png",
    "bytes": 28886
-  },
-  "IFC.us": {
-   "file": "logos/IFC.us.png",
-   "source": "https://i.imgur.com/bQdkyF9.png",
-   "bytes": 11962
   },
   "MahimaiTV.in": {
    "file": "logos/MahimaiTV.in.png",
@@ -33050,11 +32845,6 @@
    "file": "logos/SFGovTV.us.png",
    "source": "https://i.imgur.com/uYXuwmV.png",
    "bytes": 3334
-  },
-  "SYFY.us": {
-   "file": "logos/SYFY.us.png",
-   "source": "https://i.imgur.com/4fMWhUE.png",
-   "bytes": 15453
   },
   "SamarraTV.iq": {
    "file": "logos/SamarraTV.iq.png",
@@ -33150,11 +32940,6 @@
    "file": "logos/AlcanceTV.mx.png",
    "source": "https://i.imgur.com/5nYjRlb.png",
    "bytes": 85297
-  },
-  "Boomerang.us": {
-   "file": "logos/Boomerang.us.png",
-   "source": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/Boomerang_2014_logo.svg/960px-Boomerang_2014_logo.svg.png",
-   "bytes": 42050
   },
   "ChacraTV.ar": {
    "file": "logos/ChacraTV.ar.png",
@@ -33321,11 +33106,6 @@
    "source": "https://i.imgur.com/lCpf5P1.png",
    "bytes": 20421
   },
-  "TigoSports.gt": {
-   "file": "logos/TigoSports.gt.png",
-   "source": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Tigo_Sports_2025.png/960px-Tigo_Sports_2025.png",
-   "bytes": 57471
-  },
   "TuUniversoTV.co": {
    "file": "logos/TuUniversoTV.co.jpg",
    "source": "https://i.imgur.com/e6esjLZ.jpg",
@@ -33395,11 +33175,6 @@
    "file": "logos/Channel4.ru.jpg",
    "source": "https://upload.wikimedia.org/wikipedia/commons/0/00/Channel4_logo.jpg",
    "bytes": 121176
-  },
-  "DMAX.es": {
-   "file": "logos/DMAX.es.png",
-   "source": "https://i.imgur.com/En2sLlW.png",
-   "bytes": 8469
   },
   "DrisyaNewsPala.in": {
    "file": "logos/DrisyaNewsPala.in.jpg",
@@ -33480,11 +33255,6 @@
    "file": "logos/Pulse24.in.png",
    "source": "https://jiotvimages.cdn.jio.com/dare_images/images/Pulse_24.png",
    "bytes": 26518
-  },
-  "RealMadridTV.es": {
-   "file": "logos/RealMadridTV.es.png",
-   "source": "https://i.imgur.com/5pMo7dL.png",
-   "bytes": 6535
   },
   "Rete4.it": {
    "file": "logos/Rete4.it.png",
@@ -33601,11 +33371,6 @@
    "source": "https://upload.wikimedia.org/wikipedia/commons/b/b5/CBeebies_2023.svg?utm_source=es.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
    "bytes": 8155
   },
-  "CinemaxClassics.us": {
-   "file": "logos/CinemaxClassics.us.png",
-   "source": "https://upload.wikimedia.org/wikipedia/en/thumb/6/66/Cinemax_Classics_Logo.png/960px-Cinemax_Classics_Logo.png",
-   "bytes": 111412
-  },
   "CodeHealthTV.bg": {
    "file": "logos/CodeHealthTV.bg.png",
    "source": "https://i.imgur.com/NXBMzGV.png",
@@ -33620,11 +33385,6 @@
    "file": "logos/CinemaxHits.us.png",
    "source": "https://upload.wikimedia.org/wikipedia/en/thumb/f/fb/Cinemax_Hits_Logo.png/960px-Cinemax_Hits_Logo.png",
    "bytes": 94344
-  },
-  "CookingChannel.us": {
-   "file": "logos/CookingChannel.us.png",
-   "source": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/39/Cooking_Channel.svg/960px-Cooking_Channel.svg.png",
-   "bytes": 17938
   },
   "CromTV.do": {
    "file": "logos/CromTV.do.png",
@@ -33926,11 +33686,6 @@
    "source": "https://msports.pk/wp-content/uploads/2026/02/m-sports-300.png",
    "bytes": 91111
   },
-  "MTVLive.us": {
-   "file": "logos/MTVLive.us.png",
-   "source": "https://i.imgur.com/3UByLqb.png",
-   "bytes": 24902
-  },
   "MirameTV.es": {
    "file": "logos/MirameTV.es.png",
    "source": "https://i.imgur.com/LK4pLgT.png",
@@ -34091,11 +33846,6 @@
    "source": "https://i.imgur.com/mmKWrWs.png",
    "bytes": 174401
   },
-  "OnzaTV.ve": {
-   "file": "logos/OnzaTV.ve.png",
-   "source": "https://i.imgur.com/usrP6T2.png",
-   "bytes": 99374
-  },
   "PlusTLT.bo": {
    "file": "logos/PlusTLT.bo.png",
    "source": "https://plustlt.tv/wp-content/uploads/2026/07/cropped-PLUSTLT_LOGO-2.png",
@@ -34190,11 +33940,6 @@
    "file": "logos/ACNTV.cm.png",
    "source": "https://i.imgur.com/aZyKsyN.png",
    "bytes": 10651
-  },
-  "AlMasirahMubacher.ye": {
-   "file": "logos/AlMasirahMubacher.ye.jpg",
-   "source": "https://i.imgur.com/0xHb3XM.jpg",
-   "bytes": 29992
   },
   "CiudadTVResistencia.ar": {
    "file": "logos/CiudadTVResistencia.ar.png",
@@ -34336,11 +34081,6 @@
    "source": "https://play-lh.googleusercontent.com/i1oMnqeHg0lx5Dz-cndC9KWlDiwcY12_fif6YIVRYWZbw2CgpuGzabrWTPeh2aAa61PYXxSvWPtYlbSOLPbYmDs",
    "bytes": 194292
   },
-  "DestinationAmerica.us": {
-   "file": "logos/DestinationAmerica.us.png",
-   "source": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Destination_America_logo.svg/960px-Destination_America_logo.svg.png",
-   "bytes": 32108
-  },
   "ERTKids.gr": {
    "file": "logos/ERTKids.gr.png",
    "source": "https://i.imgur.com/XkSR66q.png",
@@ -34425,11 +34165,6 @@
    "file": "logos/NovorossiyaTV.ru.png",
    "source": "https://i.imgur.com/ijmf0bV.png",
    "bytes": 5493
-  },
-  "OliTV.cl": {
-   "file": "logos/OliTV.cl.jpg",
-   "source": "https://i.imgur.com/2emMRvf.jpeg",
-   "bytes": 48325
   },
   "OneChannel.gr": {
    "file": "logos/OneChannel.gr.png",
@@ -34636,11 +34371,6 @@
    "source": "https://i.imgur.com/TJEqwZo.png",
    "bytes": 17488
   },
-  "TVBahia.br": {
-   "file": "logos/TVBahia.br.png",
-   "source": "https://i.imgur.com/sJOrvHg.png",
-   "bytes": 160435
-  },
   "TVMegaBrejo.br": {
    "file": "logos/TVMegaBrejo.br.jpg",
    "source": "https://i.postimg.cc/fLR3wrpJ/Whats-App-Image-2026-11-30-at-21-30-08.jpg",
@@ -34665,11 +34395,6 @@
    "file": "logos/Unifranz.bo.svg",
    "source": "https://unifranz.edu.bo/wp-content/themes/unifranz-web/public/images/logos/logo-light-min.442cee.svg",
    "bytes": 19505
-  },
-  "5DiasTV.py": {
-   "file": "logos/5DiasTV.py.png",
-   "source": "https://i.imgur.com/AX25tmv.png",
-   "bytes": 31576
   },
   "AirConnectTV.fr": {
    "file": "logos/AirConnectTV.fr.png",
@@ -34875,11 +34600,6 @@
    "file": "logos/FOX.mx.png",
    "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/FOX_wordmark.svg/960px-FOX_wordmark.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail",
    "bytes": 21630
-  },
-  "FoodNetwork.us": {
-   "file": "logos/FoodNetwork.us.png",
-   "source": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Food_Network_New_Logo.png/960px-Food_Network_New_Logo.png",
-   "bytes": 147192
   },
   "HaGiangTV.vn": {
    "file": "logos/HaGiangTV.vn.png",
@@ -35176,11 +34896,6 @@
    "source": "https://i.imgur.com/o7EzEsV.png",
    "bytes": 5024
   },
-  "WIMNTV.pr": {
-   "file": "logos/WIMNTV.pr.png",
-   "source": "https://i.imgur.com/5ntmgEg.png",
-   "bytes": 234697
-  },
   "YichangSanxiaTravelLifeChannel.cn": {
    "file": "logos/YichangSanxiaTravelLifeChannel.cn.jpg",
    "source": "https://www.tvchinese.net/uploads/tv/ycsxlysh.jpg",
@@ -35466,16 +35181,6 @@
    "source": "https://i.imgur.com/VDXDiPC.png",
    "bytes": 6766
   },
-  "EchoroukTV.dz": {
-   "file": "logos/EchoroukTV.dz.png",
-   "source": "https://i.imgur.com/33rf7KV.png",
-   "bytes": 6982
-  },
-  "ElBiladTV.dz": {
-   "file": "logos/ElBiladTV.dz.png",
-   "source": "https://i.imgur.com/7c1JjCd.png",
-   "bytes": 2760
-  },
   "ElCanaldelFutbol.ec": {
    "file": "logos/ElCanaldelFutbol.ec.png",
    "source": "https://i.imgur.com/Wj5ZaJw.png",
@@ -35485,11 +35190,6 @@
    "file": "logos/ESPN6LatinAmerica.us.png",
    "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/ESPN_6_logo.svg/960px-ESPN_6_logo.svg.png",
    "bytes": 13256
-  },
-  "EnnaharTV.dz": {
-   "file": "logos/EnnaharTV.dz.png",
-   "source": "https://i.imgur.com/C0TCA1s.png",
-   "bytes": 69649
   },
   "FUTV.cr": {
    "file": "logos/FUTV.cr.png",
@@ -35861,11 +35561,6 @@
    "source": "https://sunnahmediagroupe.com/logo.webp",
    "bytes": 41690
   },
-  "AlImanTV.id": {
-   "file": "logos/AlImanTV.id.png",
-   "source": "https://i.imgur.com/Qj1EFf1.png",
-   "bytes": 4866
-  },
   "BalikpapanTV.id": {
    "file": "logos/BalikpapanTV.id.png",
    "source": "https://i.imgur.com/P3whqna.png",
@@ -35895,11 +35590,6 @@
    "file": "logos/DigiSport2.ro.png",
    "source": "https://i.imgur.com/KWDUi3v.png",
    "bytes": 25109
-  },
-  "EcuaStereoRadioTV.ec": {
-   "file": "logos/EcuaStereoRadioTV.ec.png",
-   "source": "https://i.imgur.com/tnFZY5O.png",
-   "bytes": 51988
   },
   "FilinfoTV.bf": {
    "file": "logos/FilinfoTV.bf.png",
@@ -36146,11 +35836,6 @@
    "source": "https://i.imgur.com/Zjxvg9u.jpeg",
    "bytes": 35707
   },
-  "DiscoveryChannel.us": {
-   "file": "logos/DiscoveryChannel.us.png",
-   "source": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/2019_Discovery_logo.svg/960px-2019_Discovery_logo.svg.png",
-   "bytes": 15670
-  },
   "DiscoveryChannelMiddleEastAfrica.us": {
    "file": "logos/DiscoveryChannelMiddleEastAfrica.us.png",
    "source": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/2019_Discovery_logo.svg/960px-2019_Discovery_logo.svg.png",
@@ -36246,11 +35931,6 @@
    "source": "https://i.imgur.com/1TcZUzH.png",
    "bytes": 42431
   },
-  "TelevisiondelEste.do": {
-   "file": "logos/TelevisiondelEste.do.png",
-   "source": "https://i.imgur.com/mmjbcGr.png",
-   "bytes": 42386
-  },
   "VentdelnordTV.es": {
    "file": "logos/VentdelnordTV.es.png",
    "source": "https://i.imgur.com/6sUkVOd.png",
@@ -36325,11 +36005,6 @@
    "file": "logos/ElSolNetworkTV.ec.png",
    "source": "https://i.imgur.com/TIH3zlP.png",
    "bytes": 223063
-  },
-  "EchoroukNews.dz": {
-   "file": "logos/EchoroukNews.dz.webp",
-   "source": "https://i.dzs.cloud/www.echoroukonline.com/wp-content/uploads/2021/03/e_646741388.jpg",
-   "bytes": 7038
   },
   "GalaxyTV.ng": {
    "file": "logos/GalaxyTV.ng.png",
@@ -36701,11 +36376,6 @@
    "source": "https://jiotvimages.cdn.jio.com/dare_images/images/nijamtv.png",
    "bytes": 36958
   },
-  "ReinoInfantil.mz": {
-   "file": "logos/ReinoInfantil.mz.png",
-   "source": "https://i.imgur.com/oAygpDw.png",
-   "bytes": 40662
-  },
   "SamiakiTV.gr": {
    "file": "logos/SamiakiTV.gr.png",
    "source": "https://i.imgur.com/9Pf1we6.png",
@@ -36806,11 +36476,6 @@
    "source": "https://i.imgur.com/DyvK28q.png",
    "bytes": 67419
   },
-  "4KidsTV.dz": {
-   "file": "logos/4KidsTV.dz.png",
-   "source": "https://i.imgur.com/507piHp.png",
-   "bytes": 13169
-  },
   "60DaysInbyAE.us": {
    "file": "logos/60DaysInbyAE.us.jpg",
    "source": "https://upload.wikimedia.org/wikipedia/en/thumb/b/b0/60_Days_In_Title_Image.jpg/250px-60_Days_In_Title_Image.jpg",
@@ -36860,11 +36525,6 @@
    "file": "logos/AlturaTV.pe.jpg",
    "source": "https://i.imgur.com/U6GwIL7.jpeg",
    "bytes": 27673
-  },
-  "BahiaTV.dz": {
-   "file": "logos/BahiaTV.dz.png",
-   "source": "https://i.imgur.com/RvfNxIw.png",
-   "bytes": 15291
   },
   "ArabiTVYecla.es": {
    "file": "logos/ArabiTVYecla.es.png",
@@ -36946,11 +36606,6 @@
    "source": "https://i.imgur.com/bsAbcmC.png",
    "bytes": 34375
   },
-  "Fatafeat.ae": {
-   "file": "logos/Fatafeat.ae.png",
-   "source": "https://i.imgur.com/jCsUXTk.png",
-   "bytes": 22299
-  },
   "FreeTVMoviesFeelGood.il": {
    "file": "logos/FreeTVMoviesFeelGood.il.png",
    "source": "https://antifriz.tv/storage/images/channel_logos/a120d1faf7d9b1335944a248a25844bf.png",
@@ -36996,16 +36651,6 @@
    "source": "https://i.imgur.com/PVt8OPN.png",
    "bytes": 41792
   },
-  "MBCMax.sa": {
-   "file": "logos/MBCMax.sa.png",
-   "source": "https://i.imgur.com/A02CptP.png",
-   "bytes": 14226
-  },
-  "MCMTop.fr": {
-   "file": "logos/MCMTop.fr.png",
-   "source": "https://i.imgur.com/EVtWQLd.png",
-   "bytes": 39007
-  },
   "MERUTV.ke": {
    "file": "logos/MERUTV.ke.jpg",
    "source": "https://i.imgur.com/EPmWNfz.jpg",
@@ -37046,11 +36691,6 @@
    "source": "https://mvstream.nordtv24.eu/wp-content/uploads/2026/03/cropped-Unbenannt-1.jpeg",
    "bytes": 68476
   },
-  "OneTV.dz": {
-   "file": "logos/OneTV.dz.png",
-   "source": "https://i.imgur.com/wluVKm3.png",
-   "bytes": 2328
-  },
   "PKTV.id": {
    "file": "logos/PKTV.id.png",
    "source": "https://i.imgur.com/mldv8Sf.png",
@@ -37085,11 +36725,6 @@
    "file": "logos/RadioAmericaEstereoTulcan.ec.png",
    "source": "https://i.imgur.com/gUqKymM.png",
    "bytes": 207740
-  },
-  "RadioFantastica989FMTulcan.ec": {
-   "file": "logos/RadioFantastica989FMTulcan.ec.jpg",
-   "source": "https://i.imgur.com/mpcIbrH.jpg",
-   "bytes": 87954
   },
   "RadioPuntoRojo897FMGuayaquil.ec": {
    "file": "logos/RadioPuntoRojo897FMGuayaquil.ec.png",
@@ -37211,11 +36846,6 @@
    "source": "https://i.imgur.com/cAo4Npm.png",
    "bytes": 34998
   },
-  "beINSports.qa": {
-   "file": "logos/beINSports.qa.png",
-   "source": "https://i.imgur.com/RLrMBlm.png",
-   "bytes": 76045
-  },
   "Yoyo.il": {
    "file": "logos/Yoyo.il.png",
    "source": "https://www.kidstv.co.il/wp-content/uploads/2024/07/yoyo-logo.png",
@@ -37226,20 +36856,10 @@
    "source": "https://blogger.googleusercontent.com/img/a/AVvXsEgao1fVZ7tV_ExJErlM5JsI8Rxv5TXJSU7ZE6p-g_qSXOiRKrAjCmX650Aw1PYv6cPqML3eKDQGZ_Z5BPYpeLwwAbZay3g4mpTVBW9Xs5D9nEVPD1i9xfOKQsRCFrOJhBgRt9L9yhfLimbu7S4Ozio2tiZ5uc45lRtyS6RjMpI-Ts1n2m_THG8K19R4STns=w800",
    "bytes": 66245
   },
-  "Baraem.qa": {
-   "file": "logos/Baraem.qa.png",
-   "source": "https://i.imgur.com/7woV4Cz.png",
-   "bytes": 36769
-  },
   "BujaTV.bi": {
    "file": "logos/BujaTV.bi.png",
    "source": "https://i.imgur.com/uUTyqNO.png",
    "bytes": 7946
-  },
-  "CartoonNetworkMENA.uk": {
-   "file": "logos/CartoonNetworkMENA.uk.png",
-   "source": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png",
-   "bytes": 19190
   },
   "CityofFortPierce.us": {
    "file": "logos/CityofFortPierce.us.png",
@@ -37281,11 +36901,6 @@
    "source": "https://i.ibb.co/8XHSVWY/IMG-20210613-153444.png",
    "bytes": 28633
   },
-  "JeemTV.qa": {
-   "file": "logos/JeemTV.qa.png",
-   "source": "https://i.imgur.com/dvCrNQ8.png",
-   "bytes": 13849
-  },
   "KosTV.gr": {
    "file": "logos/KosTV.gr.png",
    "source": "https://i.imgur.com/bdJnQ1W.png",
@@ -37300,21 +36915,6 @@
    "file": "logos/LaGranjaTV.cl.png",
    "source": "https://i.imgur.com/90luGab.png",
    "bytes": 11601
-  },
-  "LaExitosaTVRiberalta.bo": {
-   "file": "logos/LaExitosaTVRiberalta.bo.png",
-   "source": "https://i.imgur.com/LnF0zWB.png",
-   "bytes": 19609
-  },
-  "MBCPlusPower.ae": {
-   "file": "logos/MBCPlusPower.ae.png",
-   "source": "https://i.imgur.com/SWa6PX4.png",
-   "bytes": 53448
-  },
-  "MBCPlusVariety.ae": {
-   "file": "logos/MBCPlusVariety.ae.png",
-   "source": "https://i.imgur.com/SfA0YaR.png",
-   "bytes": 17828
   },
   "MBTV.us": {
    "file": "logos/MBTV.us.png",
@@ -37416,11 +37016,6 @@
    "source": "https://i.imgur.com/iL5JnSy.jpeg",
    "bytes": 22398
   },
-  "SCTV16.vn": {
-   "file": "logos/SCTV16.vn.png",
-   "source": "https://i.imgur.com/ldCYtvt.png",
-   "bytes": 60161
-  },
   "SK1.ua": {
    "file": "logos/SK1.ua.png",
    "source": "https://i.imgur.com/XiXwr5h.png",
@@ -37481,11 +37076,6 @@
    "source": "https://i.imgur.com/XHtpEfu.png",
    "bytes": 10748
   },
-  "TeleBrunca.cr": {
-   "file": "logos/TeleBrunca.cr.png",
-   "source": "https://i.imgur.com/m3xu6Ms.png",
-   "bytes": 39570
-  },
   "Teleguarico.ve": {
    "file": "logos/Teleguarico.ve.jpg",
    "source": "https://i.imgur.com/omZQfq0.jpeg",
@@ -37521,106 +37111,6 @@
    "source": "https://www.tvchinese.net/uploads/tv/ycsxggpd.jpg",
    "bytes": 12143
   },
-  "beINDrama1.qa": {
-   "file": "logos/beINDrama1.qa.png",
-   "source": "https://i.imgur.com/d6AGFro.png",
-   "bytes": 7135
-  },
-  "beINGourmet.qa": {
-   "file": "logos/beINGourmet.qa.png",
-   "source": "https://i.imgur.com/Iqvl7GS.png",
-   "bytes": 5496
-  },
-  "beINMovies2Action.qa": {
-   "file": "logos/beINMovies2Action.qa.png",
-   "source": "https://i.imgur.com/jMGd93V.png",
-   "bytes": 8996
-  },
-  "beINMovies1Premiere.qa": {
-   "file": "logos/beINMovies1Premiere.qa.png",
-   "source": "https://i.imgur.com/SmAq8yM.png",
-   "bytes": 8237
-  },
-  "beINMovies3Drama.qa": {
-   "file": "logos/beINMovies3Drama.qa.png",
-   "source": "https://i.imgur.com/STmIWSa.png",
-   "bytes": 8941
-  },
-  "beINMovies4Family.qa": {
-   "file": "logos/beINMovies4Family.qa.png",
-   "source": "https://i.imgur.com/CjFA3mj.png",
-   "bytes": 8314
-  },
-  "beINSeries2.qa": {
-   "file": "logos/beINSeries2.qa.png",
-   "source": "https://i.imgur.com/c0B8bmf.png",
-   "bytes": 10652
-  },
-  "beINSeries1.qa": {
-   "file": "logos/beINSeries1.qa.png",
-   "source": "https://i.imgur.com/nCkbPOD.png",
-   "bytes": 9773
-  },
-  "beINSports1.qa": {
-   "file": "logos/beINSports1.qa.png",
-   "source": "https://i.imgur.com/Vtk2cGI.png",
-   "bytes": 37449
-  },
-  "beINSports2.qa": {
-   "file": "logos/beINSports2.qa.png",
-   "source": "https://i.imgur.com/vUJZSvs.png",
-   "bytes": 41474
-  },
-  "beINSports3.qa": {
-   "file": "logos/beINSports3.qa.png",
-   "source": "https://i.imgur.com/UYSMao3.png",
-   "bytes": 200465
-  },
-  "beINSports5.qa": {
-   "file": "logos/beINSports5.qa.png",
-   "source": "https://i.imgur.com/2Rha5aY.png",
-   "bytes": 30013
-  },
-  "beINSports6.qa": {
-   "file": "logos/beINSports6.qa.png",
-   "source": "https://i.imgur.com/0wBdLYb.png",
-   "bytes": 31267
-  },
-  "beINSports8.qa": {
-   "file": "logos/beINSports8.qa.png",
-   "source": "https://i.imgur.com/CaFEyVn.png",
-   "bytes": 31030
-  },
-  "beINSports7.qa": {
-   "file": "logos/beINSports7.qa.png",
-   "source": "https://i.imgur.com/iODFwZi.png",
-   "bytes": 29707
-  },
-  "beINSportsNews.qa": {
-   "file": "logos/beINSportsNews.qa.png",
-   "source": "https://i.imgur.com/ZNjQzR5.png",
-   "bytes": 9599
-  },
-  "beINSportsXtra1.qa": {
-   "file": "logos/beINSportsXtra1.qa.png",
-   "source": "https://i.imgur.com/O9lTxQA.png",
-   "bytes": 7958
-  },
-  "beINSportsXtra2.qa": {
-   "file": "logos/beINSportsXtra2.qa.png",
-   "source": "https://i.imgur.com/08Y2CW1.png",
-   "bytes": 8532
-  },
-  "beINSports4.qa": {
-   "file": "logos/beINSports4.qa.png",
-   "source": "https://i.imgur.com/vwAgJNi.png",
-   "bytes": 29959
-  },
-  "beINSports9.qa": {
-   "file": "logos/beINSports9.qa.png",
-   "source": "https://assets.bein.com/mena/sites/3/2023/09/logos-_beINSPORTS9.png",
-   "bytes": 12418
-  },
   "TeleRegencyTV.ng": {
    "file": "logos/TeleRegencyTV.ng.png",
    "source": "https://teleregency.tv/logo-white.png",
@@ -37636,75 +37126,10 @@
    "source": "https://i.imgur.com/V055t5e.png",
    "bytes": 38063
   },
-  "AlYawm.ae": {
-   "file": "logos/AlYawm.ae.png",
-   "source": "https://i.imgur.com/0HYTK6w.png",
-   "bytes": 6434
-  },
   "AlWafaTarim.id": {
    "file": "logos/AlWafaTarim.id.png",
    "source": "https://i.ibb.co/3yfMjmf/logo-3.png",
    "bytes": 67506
-  },
-  "AlkassEight.qa": {
-   "file": "logos/AlkassEight.qa.png",
-   "source": "https://i.imgur.com/ADQkn9l.png",
-   "bytes": 5506
-  },
-  "AlkassFour.qa": {
-   "file": "logos/AlkassFour.qa.png",
-   "source": "https://i.imgur.com/iDL65Wu.png",
-   "bytes": 4685
-  },
-  "AlkassNine.qa": {
-   "file": "logos/AlkassNine.qa.png",
-   "source": "https://i.imgur.com/HZmyKrS.png",
-   "bytes": 4743
-  },
-  "AlkassFive.qa": {
-   "file": "logos/AlkassFive.qa.png",
-   "source": "https://i.imgur.com/6RGNGsM.png",
-   "bytes": 5080
-  },
-  "AlkassOne.qa": {
-   "file": "logos/AlkassOne.qa.png",
-   "source": "https://i.imgur.com/10mmlha.png",
-   "bytes": 5010
-  },
-  "AlkassSeven.qa": {
-   "file": "logos/AlkassSeven.qa.png",
-   "source": "https://i.imgur.com/3eyHP3S.png",
-   "bytes": 6505
-  },
-  "AlkassSix.qa": {
-   "file": "logos/AlkassSix.qa.png",
-   "source": "https://i.imgur.com/CrPSPSC.png",
-   "bytes": 5104
-  },
-  "AlkassSHOOF2.qa": {
-   "file": "logos/AlkassSHOOF2.qa.png",
-   "source": "https://shoof.alkass.net/assets/images/shoof2.png",
-   "bytes": 2315
-  },
-  "AlkassSHOOF.qa": {
-   "file": "logos/AlkassSHOOF.qa.png",
-   "source": "https://shoof.alkass.net/assets/images/shoof.png",
-   "bytes": 1414
-  },
-  "AlkassTen.qa": {
-   "file": "logos/AlkassTen.qa.png",
-   "source": "https://i.imgur.com/zbWYks3.png",
-   "bytes": 4618
-  },
-  "AlkassThree.qa": {
-   "file": "logos/AlkassThree.qa.png",
-   "source": "https://i.imgur.com/d57BdFh.png",
-   "bytes": 5551
-  },
-  "AlkassTwo.qa": {
-   "file": "logos/AlkassTwo.qa.png",
-   "source": "https://i.imgur.com/8w61kFX.png",
-   "bytes": 5199
   },
   "AmazonicaTV.pe": {
    "file": "logos/AmazonicaTV.pe.jpg",
@@ -37750,16 +37175,6 @@
    "file": "logos/Canal8CCProducciones.py.jpg",
    "source": "https://i.imgur.com/SVj5fjg.jpg",
    "bytes": 109666
-  },
-  "Cinema1.ae": {
-   "file": "logos/Cinema1.ae.png",
-   "source": "https://i.imgur.com/qvfmqE1.png",
-   "bytes": 7604
-  },
-  "Cinema2.ae": {
-   "file": "logos/Cinema2.ae.png",
-   "source": "https://i.imgur.com/rOvgTZf.png",
-   "bytes": 8238
   },
   "CityTVCarlsbad.us": {
    "file": "logos/CityTVCarlsbad.us.png",
@@ -37811,11 +37226,6 @@
    "source": "https://antifriz.tv/storage/images/channel_logos/ce3919cce3112574510488fb00ec4a7a.png",
    "bytes": 38033
   },
-  "Fann.ae": {
-   "file": "logos/Fann.ae.png",
-   "source": "https://i.imgur.com/bQWhS0W.png",
-   "bytes": 5884
-  },
   "FernandinaBeachChannel.us": {
    "file": "logos/FernandinaBeachChannel.us.png",
    "source": "https://i.imgur.com/9UfyekJ.png",
@@ -37830,11 +37240,6 @@
    "file": "logos/DmodaChannel.bo.png",
    "source": "https://dmoda.com.bo/wp-content/uploads/2025/07/09-LOGO-EN-BLANCO-LIGHT-380-X-180-pixeles.png",
    "bytes": 11237
-  },
-  "HGTVArabia.us": {
-   "file": "logos/HGTVArabia.us.png",
-   "source": "https://i.imgur.com/xJ0f09L.png",
-   "bytes": 3563
   },
   "HypeRadioTV.cw": {
    "file": "logos/HypeRadioTV.cw.png",
@@ -37880,16 +37285,6 @@
    "file": "logos/LitusTV.ar.png",
    "source": "https://i.imgur.com/QIGSf4L.png",
    "bytes": 3461
-  },
-  "MTV.us": {
-   "file": "logos/MTV.us.png",
-   "source": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/MTV_2021_%28brand_version%29.svg/960px-MTV_2021_%28brand_version%29.svg.png",
-   "bytes": 24540
-  },
-  "MTVGuyana.gy": {
-   "file": "logos/MTVGuyana.gy.png",
-   "source": "https://i.imgur.com/Ky70brA.png",
-   "bytes": 22155
   },
   "MadaniTV.id": {
    "file": "logos/MadaniTV.id.png",
@@ -37991,11 +37386,6 @@
    "source": "https://sangeorztv.ro/wp-content/uploads/2025/12/sangeorz-tv-3.png",
    "bytes": 143384
   },
-  "StarMoviesMiddleEast.ae": {
-   "file": "logos/StarMoviesMiddleEast.ae.png",
-   "source": "https://i.imgur.com/JhT3k6R.png",
-   "bytes": 5962
-  },
   "StudioPascoTV.pe": {
    "file": "logos/StudioPascoTV.pe.jpg",
    "source": "https://i.imgur.com/zgyNuVE.jpeg",
@@ -38005,11 +37395,6 @@
    "file": "logos/TATV.id.png",
    "source": "https://i.imgur.com/1f0EC7t.png",
    "bytes": 18508
-  },
-  "TLCArabia.us": {
-   "file": "logos/TLCArabia.us.png",
-   "source": "https://i.imgur.com/qcbUHtX.png",
-   "bytes": 9014
   },
   "TVCosmos.pe": {
    "file": "logos/TVCosmos.pe.png",
@@ -38121,25 +37506,10 @@
    "source": "https://i.imgur.com/Qm88HT0.png",
    "bytes": 12276
   },
-  "AXNBlack.de": {
-   "file": "logos/AXNBlack.de.png",
-   "source": "https://i.imgur.com/Peo1QiZ.png",
-   "bytes": 7706
-  },
-  "AXNWhite.de": {
-   "file": "logos/AXNWhite.de.svg",
-   "source": "https://upload.wikimedia.org/wikipedia/commons/6/68/AXN_White_logo_%282015%29.svg",
-   "bytes": 3541
-  },
   "AmericaSports.ar": {
    "file": "logos/AmericaSports.ar.png",
    "source": "https://i.imgur.com/GOQ9zOI.png",
    "bytes": 142337
-  },
-  "AnimalPlanetEurope.uk": {
-   "file": "logos/AnimalPlanetEurope.uk.png",
-   "source": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/2018_Animal_Planet_logo.svg/960px-2018_Animal_Planet_logo.svg.png",
-   "bytes": 26889
   },
   "BomChannel.it": {
    "file": "logos/BomChannel.it.png",
@@ -38166,11 +37536,6 @@
    "source": "https://i.imgur.com/7dl4yQY.jpeg",
    "bytes": 35833
   },
-  "CartoonitoMENA.uk": {
-   "file": "logos/CartoonitoMENA.uk.png",
-   "source": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Cartoonito_-_Logo_2021.svg/960px-Cartoonito_-_Logo_2021.svg.png",
-   "bytes": 18054
-  },
   "CineAr.ar": {
    "file": "logos/CineAr.ar.png",
    "source": "https://i.imgur.com/Iozv4tT.png",
@@ -38191,45 +37556,20 @@
    "source": "https://i.imgur.com/CDsoyjN.png",
    "bytes": 10423
   },
-  "DMC.eg": {
-   "file": "logos/DMC.eg.png",
-   "source": "https://i.imgur.com/iy70Xxr.png",
-   "bytes": 78880
-  },
-  "DMCDrama.eg": {
-   "file": "logos/DMCDrama.eg.png",
-   "source": "https://i.imgur.com/OOXylJI.png",
-   "bytes": 28860
-  },
   "DiyaTV.us": {
    "file": "logos/DiyaTV.us.png",
    "source": "https://i.imgur.com/1fC7tqH.png",
    "bytes": 50331
-  },
-  "ElHayatTV.dz": {
-   "file": "logos/ElHayatTV.dz.png",
-   "source": "https://i.imgur.com/C0s1I8w.png",
-   "bytes": 9495
   },
   "EuroTV.it": {
    "file": "logos/EuroTV.it.png",
    "source": "https://i.imgur.com/HFWWzKT.png",
    "bytes": 156119
   },
-  "FoodNetworkEMEA.us": {
-   "file": "logos/FoodNetworkEMEA.us.png",
-   "source": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Food_Network_New_Logo.png/960px-Food_Network_New_Logo.png",
-   "bytes": 147192
-  },
   "GHTelevision.do": {
    "file": "logos/GHTelevision.do.png",
    "source": "https://i.imgur.com/xhkiiO3.png",
    "bytes": 63934
-  },
-  "HTVCTravelandLife.vn": {
-   "file": "logos/HTVCTravelandLife.vn.jpg",
-   "source": "https://i.ibb.co/wrLsstBH/IMG-2901.jpg",
-   "bytes": 9690
   },
   "Hunedoara1.ro": {
    "file": "logos/Hunedoara1.ro.png",
@@ -38301,50 +37641,10 @@
    "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Nicktoons_Logo_2023.svg/1920px-Nicktoons_Logo_2023.svg.png",
    "bytes": 123553
   },
-  "OSNFamily.ae": {
-   "file": "logos/OSNFamily.ae.png",
-   "source": "https://i.imgur.com/UHKrdBL.png",
-   "bytes": 3003
-  },
-  "OSNMezze.ae": {
-   "file": "logos/OSNMezze.ae.png",
-   "source": "https://i.imgur.com/BGypWYj.png",
-   "bytes": 2939
-  },
-  "OSNMoviesAction.ae": {
-   "file": "logos/OSNMoviesAction.ae.png",
-   "source": "https://i.imgur.com/uOzyKup.png",
-   "bytes": 4175
-  },
-  "OSNMoviesHollywood.ae": {
-   "file": "logos/OSNMoviesHollywood.ae.png",
-   "source": "https://i.imgur.com/ygywH3O.png",
-   "bytes": 5212
-  },
   "ONVFamily.vn": {
    "file": "logos/ONVFamily.vn.png",
    "source": "https://raw.githubusercontent.com/HaNoiIPTV/HaNoiIPTV.m3u/refs/heads/master/VTVCab20%20-%20ON%20VFamily.png",
    "bytes": 155291
-  },
-  "OSNSeriesPrime.ae": {
-   "file": "logos/OSNSeriesPrime.ae.png",
-   "source": "https://i.imgur.com/5UO3QHi.png",
-   "bytes": 3871
-  },
-  "OSNYahala.ae": {
-   "file": "logos/OSNYahala.ae.png",
-   "source": "https://i.imgur.com/FHyYEDC.png",
-   "bytes": 2362
-  },
-  "OSNYahalaBilArabi.ae": {
-   "file": "logos/OSNYahalaBilArabi.ae.png",
-   "source": "https://i.imgur.com/963jtZb.png",
-   "bytes": 3256
-  },
-  "OSNShowcase.ae": {
-   "file": "logos/OSNShowcase.ae.png",
-   "source": "https://i.imgur.com/o43yDem.png",
-   "bytes": 3674
   },
   "OvacionTV.pe": {
    "file": "logos/OvacionTV.pe.png",
@@ -38355,11 +37655,6 @@
    "file": "logos/PaciContemporaryChannel.it.png",
    "source": "https://i.imgur.com/RtOvD2M.png",
    "bytes": 9375
-  },
-  "ParamountNetwork.us": {
-   "file": "logos/ParamountNetwork.us.png",
-   "source": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/Paramount_Network.svg/960px-Paramount_Network.svg.png",
-   "bytes": 103282
   },
   "PrimaFree.it": {
    "file": "logos/PrimaFree.it.jpg",
@@ -38385,11 +37680,6 @@
    "file": "logos/RodjaTV.id.png",
    "source": "https://i.imgur.com/XwCeHlC.png",
    "bytes": 28687
-  },
-  "SSBCTV.ss": {
-   "file": "logos/SSBCTV.ss.png",
-   "source": "https://i.imgur.com/QpWjbMq.png",
-   "bytes": 51676
   },
   "SolTV.sv": {
    "file": "logos/SolTV.sv.png",
@@ -38431,11 +37721,6 @@
    "source": "https://www.taurianovatv.it/wp-content/uploads/2024/04/cropped-FotoJet-2-HD15.jpg",
    "bytes": 7768
   },
-  "TaybaTV.sd": {
-   "file": "logos/TaybaTV.sd.jpg",
-   "source": "https://user-images.githubusercontent.com/41021857/75287296-67145080-581a-11ea-8978-5e31cdd84243.jpg",
-   "bytes": 15710
-  },
   "TeleLiguriaSud.it": {
    "file": "logos/TeleLiguriaSud.it.png",
    "source": "https://i.imgur.com/OxgSGUW.png",
@@ -38450,11 +37735,6 @@
    "file": "logos/Teleganes.es.png",
    "source": "https://i.imgur.com/BXyplMX.png",
    "bytes": 197147
-  },
-  "TheFilipinoChannelMiddleEast.us": {
-   "file": "logos/TheFilipinoChannelMiddleEast.us.png",
-   "source": "https://upload.wikimedia.org/wikipedia/en/thumb/d/d1/The_Filipino_Channel_2011_logo.svg/960px-The_Filipino_Channel_2011_logo.svg.png",
-   "bytes": 38405
   },
   "Value24TV.it": {
    "file": "logos/Value24TV.it.png",
@@ -38475,11 +37755,6 @@
    "file": "logos/AcustikTV.mx.png",
    "source": "https://i.imgur.com/dhiNIng.png",
    "bytes": 19412
-  },
-  "AdenTV.ye": {
-   "file": "logos/AdenTV.ye.png",
-   "source": "https://i.imgur.com/ut3fI8D.png",
-   "bytes": 8556
   },
   "AlRiyadhRadio.sa": {
    "file": "logos/AlRiyadhRadio.sa.png",
@@ -38661,11 +37936,6 @@
    "source": "https://i.imgur.com/eT7iE34.png",
    "bytes": 52675
   },
-  "LuaLuaTV.uk": {
-   "file": "logos/LuaLuaTV.uk.png",
-   "source": "https://i.imgur.com/Xoeeogw.png",
-   "bytes": 30601
-  },
   "MGSTV.id": {
    "file": "logos/MGSTV.id.png",
    "source": "https://i.imgur.com/MYU7dsZ.png",
@@ -38746,11 +38016,6 @@
    "source": "https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1147.png",
    "bytes": 35510
   },
-  "SyrianNewsChannel.sy": {
-   "file": "logos/SyrianNewsChannel.sy.png",
-   "source": "https://i.imgur.com/G17eCq6.png",
-   "bytes": 80535
-  },
   "T5Satelital.ar": {
    "file": "logos/T5Satelital.ar.png",
    "source": "https://i.imgur.com/ZcD0rUP.png",
@@ -38765,11 +38030,6 @@
    "file": "logos/TVNorteChiclayo.pe.png",
    "source": "https://i.imgur.com/0fg6m2L.png",
    "bytes": 87194
-  },
-  "TV3.dz": {
-   "file": "logos/TV3.dz.png",
-   "source": "https://i.imgur.com/EQTGCbm.png",
-   "bytes": 32683
   },
   "TeleBoston.us": {
    "file": "logos/TeleBoston.us.png",
@@ -38786,20 +38046,10 @@
    "source": "https://i.imgur.com/vTfxkjW.png",
    "bytes": 21053
   },
-  "TraditionalTV.ro": {
-   "file": "logos/TraditionalTV.ro.png",
-   "source": "https://i.ibb.co/G5bNH48/Traditional-TV-HD.png",
-   "bytes": 36805
-  },
   "UpinIpinChannel.my": {
    "file": "logos/UpinIpinChannel.my.jpg",
    "source": "https://videocdn.bamboo-cloud.com/p/11261/sp/1126100/thumbnail/entry_id/0_bfi3ryy4/version/100002/width/800",
    "bytes": 109916
-  },
-  "YemenShababChannel.ye": {
-   "file": "logos/YemenShababChannel.ye.png",
-   "source": "https://i.imgur.com/H5Oi2NS.png",
-   "bytes": 12570
   },
   "YouTV.vn": {
    "file": "logos/YouTV.vn.png",
@@ -38815,31 +38065,6 @@
    "file": "logos/AXNCrime.us.png",
    "source": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/AXN_Crime_-_Logo.png/960px-AXN_Crime_-_Logo.png",
    "bytes": 156267
-  },
-  "AlQaheraNews.eg": {
-   "file": "logos/AlQaheraNews.eg.png",
-   "source": "https://i.imgur.com/37t7yfO.png",
-   "bytes": 10218
-  },
-  "AlSafwa.ae": {
-   "file": "logos/AlSafwa.ae.png",
-   "source": "https://i.imgur.com/bMk4O5E.png",
-   "bytes": 3780
-  },
-  "AlBawadiTV.kw": {
-   "file": "logos/AlBawadiTV.kw.png",
-   "source": "https://i.imgur.com/i3FRml2.png",
-   "bytes": 11869
-  },
-  "AlraiTV.kw": {
-   "file": "logos/AlraiTV.kw.png",
-   "source": "https://i.imgur.com/ZohZFuq.png",
-   "bytes": 20672
-  },
-  "AlkassSHOOF3.qa": {
-   "file": "logos/AlkassSHOOF3.qa.png",
-   "source": "https://shoof.alkass.net/assets/images/shoof3.png",
-   "bytes": 4732
   },
   "Antena21.do": {
    "file": "logos/Antena21.do.png",
@@ -38866,40 +38091,15 @@
    "source": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/Atrescine_logo.svg/960px-Atrescine_logo.svg.png",
    "bytes": 30058
   },
-  "BarakaTelevision.cd": {
-   "file": "logos/BarakaTelevision.cd.png",
-   "source": "https://i.imgur.com/IKXddHN.png",
-   "bytes": 5404
-  },
   "BoasNovas.br": {
    "file": "logos/BoasNovas.br.png",
    "source": "https://i.imgur.com/ZqhizdP.png",
    "bytes": 97952
   },
-  "CBC.eg": {
-   "file": "logos/CBC.eg.png",
-   "source": "https://i.imgur.com/8apNaLP.png",
-   "bytes": 31963
-  },
-  "CBCDrama.eg": {
-   "file": "logos/CBCDrama.eg.png",
-   "source": "https://i.imgur.com/I8YdakH.png",
-   "bytes": 37456
-  },
-  "CBCSofra.eg": {
-   "file": "logos/CBCSofra.eg.png",
-   "source": "https://i.imgur.com/YAdk2WR.png",
-   "bytes": 189672
-  },
   "Canal9CongresodelaRepublica.gt": {
    "file": "logos/Canal9CongresodelaRepublica.gt.png",
    "source": "https://i.imgur.com/gvS8mNy.png",
    "bytes": 85944
-  },
-  "ChampionTV.ci": {
-   "file": "logos/ChampionTV.ci.png",
-   "source": "https://i.imgur.com/WjHSrHN.png",
-   "bytes": 22453
   },
   "ChinolaTV.do": {
    "file": "logos/ChinolaTV.do.png",
@@ -38910,16 +38110,6 @@
    "file": "logos/ComedyCentral.uk.png",
    "source": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Comedy_Central_2018.svg/960px-Comedy_Central_2018.svg.png",
    "bytes": 32089
-  },
-  "ExtraLive.eg": {
-   "file": "logos/ExtraLive.eg.png",
-   "source": "https://i.imgur.com/Cv2O0Cj.png",
-   "bytes": 7416
-  },
-  "ExtraNews.eg": {
-   "file": "logos/ExtraNews.eg.png",
-   "source": "https://i.imgur.com/9HREF7o.png",
-   "bytes": 84388
   },
   "FreeTVComedy.il": {
    "file": "logos/FreeTVComedy.il.webp",
@@ -39031,11 +38221,6 @@
    "source": "https://static-cdn.jtvnw.net/jtv_user_pictures/6b97e19f-4243-4d48-b794-ff8cf54d795f-profile_image-300x300.png",
    "bytes": 144299
   },
-  "KandelaTV.ve": {
-   "file": "logos/KandelaTV.ve.jpg",
-   "source": "https://i.imgur.com/cCFxyIp.jpg",
-   "bytes": 60338
-  },
   "LaMetroTV.cl": {
    "file": "logos/LaMetroTV.cl.jpg",
    "source": "https://i.imgur.com/0aoI5Zd.jpeg",
@@ -39091,11 +38276,6 @@
    "source": "https://i.imgur.com/12Z9qPw.png",
    "bytes": 103384
   },
-  "RTV.ec": {
-   "file": "logos/RTV.ec.png",
-   "source": "https://i.imgur.com/DzxGHRZ.png",
-   "bytes": 20089
-  },
   "PortuguesaTelevision.ve": {
    "file": "logos/PortuguesaTelevision.ve.jpg",
    "source": "https://intervenhosting.net/roku/portutv/portutv.jpg",
@@ -39111,20 +38291,10 @@
    "source": "https://i.imgur.com/uiTgClU.png",
    "bytes": 93889
   },
-  "SalajeanulINFO.ro": {
-   "file": "logos/SalajeanulINFO.ro.png",
-   "source": "https://i.imgur.com/IoSqOH7.png",
-   "bytes": 94642
-  },
   "StingrayStargaze.ca": {
    "file": "logos/StingrayStargaze.ca.png",
    "source": "https://www.stingray.com/wp-content/uploads/2026/01/stargaze_logo_200x98.png",
    "bytes": 14308
-  },
-  "TCMCinema.fr": {
-   "file": "logos/TCMCinema.fr.png",
-   "source": "https://i.imgur.com/fT4XxM6.png",
-   "bytes": 25866
   },
   "TVFamille.mq": {
    "file": "logos/TVFamille.mq.png",
@@ -39146,11 +38316,6 @@
    "source": "https://i.imgur.com/M9A6hqR.png",
    "bytes": 17910
   },
-  "TravelChannelEMEA.uk": {
-   "file": "logos/TravelChannelEMEA.uk.png",
-   "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Travel_Channel_-_Logo.svg/3840px-Travel_Channel_-_Logo.svg.png?utm_source=pl.wikipedia.org&utm_campaign=index&utm_content=thumbnail",
-   "bytes": 136960
-  },
   "UniverTV.ru": {
    "file": "logos/UniverTV.ru.png",
    "source": "https://i.imgur.com/r3u0mxr.png",
@@ -39160,46 +38325,6 @@
    "file": "logos/WayTV.pt.png",
    "source": "https://i.ibb.co/gdpvKpS/cropped-Asset-1.png",
    "bytes": 2418
-  },
-  "beIN4K.qa": {
-   "file": "logos/beIN4K.qa.png",
-   "source": "https://i.imgur.com/TTxh9tZ.png",
-   "bytes": 6739
-  },
-  "beINSportsXtra4.qa": {
-   "file": "logos/beINSportsXtra4.qa.png",
-   "source": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRclZPKBJ19uLwHVtsdzc0a_SMaxHne7MiyG8KRmB-FlkPwiEMF6YXpp5pG&s=10",
-   "bytes": 16918
-  },
-  "beINSportsXtra5.qa": {
-   "file": "logos/beINSportsXtra5.qa.png",
-   "source": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRSkp6IxRtgjtowTSi2Kc4dwr7IQTWeksc74Dhwczn7xmHUdLtK78r_lVA&s=10",
-   "bytes": 16590
-  },
-  "beINSportsXtra3.qa": {
-   "file": "logos/beINSportsXtra3.qa.png",
-   "source": "https://beinsportsksa.net/wp-content/themes/bein/assets/images/channels/logos-_beINSPORTSXTRA3.png",
-   "bytes": 14024
-  },
-  "beINSportsXtra6.qa": {
-   "file": "logos/beINSportsXtra6.qa.png",
-   "source": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTTgsn6DAZ83OYm60D1GTM45z_7Gwg3Mj7hz-SXQ7kCF2bZOx2ZrOo4LnE&s=10",
-   "bytes": 17460
-  },
-  "beINSportsXtra7.qa": {
-   "file": "logos/beINSportsXtra7.qa.png",
-   "source": "https://beinsportsksa.net/wp-content/themes/bein/assets/images/channels/beIN_SPORTS_XTRA_07_bein.com_.png",
-   "bytes": 16393
-  },
-  "beINSportsXtra8.qa": {
-   "file": "logos/beINSportsXtra8.qa.png",
-   "source": "https://beinsportsksa.net/wp-content/themes/bein/assets/images/channels/beIN_SPORTS_XTRA_08_Bein.com_.png",
-   "bytes": 16980
-  },
-  "beINSportsXtra9.qa": {
-   "file": "logos/beINSportsXtra9.qa.png",
-   "source": "https://beinsportsksa.net/wp-content/themes/bein/assets/images/channels/beIN_SPORTS_XTRA_Digital_09_Bein.com_.png",
-   "bytes": 16928
   },
   "viaTelePaese.fr": {
    "file": "logos/viaTelePaese.fr.png",
@@ -39211,11 +38336,6 @@
    "source": "https://i.imgur.com/bSXKdK5.png",
    "bytes": 30551
   },
-  "AICTV.ye": {
-   "file": "logos/AICTV.ye.png",
-   "source": "https://i.imgur.com/klCgyAL.png",
-   "bytes": 9306
-  },
   "ADBTV.pt": {
    "file": "logos/ADBTV.pt.jpg",
    "source": "https://i.ibb.co/HGfTJwt/ADBTV.jpg",
@@ -39225,16 +38345,6 @@
    "file": "logos/AIONTV.do.png",
    "source": "https://i.imgur.com/DBvm7YS.png",
    "bytes": 92722
-  },
-  "AXN.es": {
-   "file": "logos/AXN.es.png",
-   "source": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/AXN_logo_%282015%29.svg/960px-AXN_logo_%282015%29.svg.png",
-   "bytes": 5597
-  },
-  "AlHawyah.ye": {
-   "file": "logos/AlHawyah.ye.png",
-   "source": "https://i.imgur.com/PbzccXt.png",
-   "bytes": 5176
   },
   "AntenaTV.mx": {
    "file": "logos/AntenaTV.mx.png",
@@ -39311,11 +38421,6 @@
    "source": "https://i.imgur.com/ABdmZMc.png",
    "bytes": 20436
   },
-  "Hero.fi": {
-   "file": "logos/Hero.fi.png",
-   "source": "https://i.imgur.com/4t5JQLY.png",
-   "bytes": 40032
-  },
   "History.br": {
    "file": "logos/History.br.png",
    "source": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/History_%282021%29.svg/500px-History_%282021%29.svg.png",
@@ -39331,11 +38436,6 @@
    "source": "https://i.imgur.com/a9hgTmM.png",
    "bytes": 69340
   },
-  "K2.it": {
-   "file": "logos/K2.it.png",
-   "source": "https://i.imgur.com/T1E8rFF.png",
-   "bytes": 46412
-  },
   "LunaTVCanal53.do": {
    "file": "logos/LunaTVCanal53.do.png",
    "source": "https://i.imgur.com/EvX5aqI.png",
@@ -39345,11 +38445,6 @@
    "file": "logos/MISATV.ro.png",
    "source": "https://i.imgur.com/2RxQNm6.png",
    "bytes": 27023
-  },
-  "NationalGeographicMiddleEast.uk": {
-   "file": "logos/NationalGeographicMiddleEast.uk.png",
-   "source": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Natgeologo.svg/960px-Natgeologo.svg.png",
-   "bytes": 19589
   },
   "Nelonen.fi": {
    "file": "logos/Nelonen.fi.png",
@@ -39366,11 +38461,6 @@
    "source": "https://i.imgur.com/ijuJfmd.png",
    "bytes": 24337
   },
-  "Nickelodeon.es": {
-   "file": "logos/Nickelodeon.es.png",
-   "source": "https://i.imgur.com/E84jnP8.png",
-   "bytes": 9612
-  },
   "MontonesTV.do": {
    "file": "logos/MontonesTV.do.png",
    "source": "https://montonestv.com/wp-content/uploads/2025/11/montones-logo.png",
@@ -39386,35 +38476,15 @@
    "source": "https://i.imgur.com/jFP50g2.png",
    "bytes": 16697
   },
-  "OviedoTV.py": {
-   "file": "logos/OviedoTV.py.png",
-   "source": "https://i.imgur.com/6OlfgSQ.png",
-   "bytes": 147504
-  },
   "PascoTV.us": {
    "file": "logos/PascoTV.us.png",
    "source": "https://i.imgur.com/CM91sME.png",
    "bytes": 66531
   },
-  "Polonia1.pl": {
-   "file": "logos/Polonia1.pl.png",
-   "source": "https://i.imgur.com/4TVDMGD.png",
-   "bytes": 51448
-  },
-  "RFMTV.fr": {
-   "file": "logos/RFMTV.fr.png",
-   "source": "https://i.imgur.com/FVDTJxW.png",
-   "bytes": 189213
-  },
   "RTHKTV31.hk": {
    "file": "logos/RTHKTV31.hk.png",
    "source": "https://i.imgur.com/kf818kM.png",
    "bytes": 43160
-  },
-  "RTPAfrica.pt": {
-   "file": "logos/RTPAfrica.pt.png",
-   "source": "https://cdn-images.rtp.pt/common/img/channels/logos/color/horizontal/rtpafrica_2026.png",
-   "bytes": 14532
   },
   "NotisurTV.do": {
    "file": "logos/NotisurTV.do.jpg",
@@ -39425,16 +38495,6 @@
    "file": "logos/RadioRitmoFM.cl.png",
    "source": "https://i.imgur.com/qU3E0kX.png",
    "bytes": 77987
-  },
-  "RaiPremium.it": {
-   "file": "logos/RaiPremium.it.png",
-   "source": "https://i.imgur.com/40g5Urz.png",
-   "bytes": 24263
-  },
-  "RaiSport.it": {
-   "file": "logos/RaiSport.it.png",
-   "source": "https://i.imgur.com/6PEevOM.png",
-   "bytes": 30155
   },
   "Reporter.ua": {
    "file": "logos/Reporter.ua.png",
@@ -39451,105 +38511,10 @@
    "source": "https://i.imgur.com/ZmFfy9o.png",
    "bytes": 41042
   },
-  "SCTV20.vn": {
-   "file": "logos/SCTV20.vn.png",
-   "source": "https://i.imgur.com/7ABZhfZ.png",
-   "bytes": 43468
-  },
-  "SCTV14.vn": {
-   "file": "logos/SCTV14.vn.png",
-   "source": "https://i.imgur.com/rIqmRNK.png",
-   "bytes": 47461
-  },
-  "SCTV7.vn": {
-   "file": "logos/SCTV7.vn.png",
-   "source": "https://i.imgur.com/xbIUZYd.png",
-   "bytes": 38819
-  },
-  "SVT1.se": {
-   "file": "logos/SVT1.se.png",
-   "source": "https://i.imgur.com/j6KusQX.png",
-   "bytes": 16206
-  },
-  "SVT2.se": {
-   "file": "logos/SVT2.se.png",
-   "source": "https://i.imgur.com/pGWvCxp.png",
-   "bytes": 17853
-  },
   "SanNicolasTV.cl": {
    "file": "logos/SanNicolasTV.cl.png",
    "source": "https://i.imgur.com/z94YCpH.png",
    "bytes": 3846
-  },
-  "SkyArte.it": {
-   "file": "logos/SkyArte.it.png",
-   "source": "https://i.imgur.com/IK4Hlwt.png",
-   "bytes": 115283
-  },
-  "SkyCrime.it": {
-   "file": "logos/SkyCrime.it.png",
-   "source": "https://i.imgur.com/GtzBChY.png",
-   "bytes": 40299
-  },
-  "SkyDocumentaries.it": {
-   "file": "logos/SkyDocumentaries.it.png",
-   "source": "https://i.imgur.com/bCJZZo6.png",
-   "bytes": 19991
-  },
-  "SkyPrimafila1.it": {
-   "file": "logos/SkyPrimafila1.it.png",
-   "source": "https://i.imgur.com/tSH7Jo8.png",
-   "bytes": 21954
-  },
-  "SkyPrimafila10.it": {
-   "file": "logos/SkyPrimafila10.it.png",
-   "source": "https://i.imgur.com/tSH7Jo8.png",
-   "bytes": 21954
-  },
-  "SkyPrimafila16.it": {
-   "file": "logos/SkyPrimafila16.it.png",
-   "source": "https://i.imgur.com/tSH7Jo8.png",
-   "bytes": 21954
-  },
-  "SkyPrimafila2.it": {
-   "file": "logos/SkyPrimafila2.it.png",
-   "source": "https://i.imgur.com/tSH7Jo8.png",
-   "bytes": 21954
-  },
-  "SkyPrimafila4.it": {
-   "file": "logos/SkyPrimafila4.it.png",
-   "source": "https://i.imgur.com/tSH7Jo8.png",
-   "bytes": 21954
-  },
-  "SkyPrimafila5.it": {
-   "file": "logos/SkyPrimafila5.it.png",
-   "source": "https://i.imgur.com/tSH7Jo8.png",
-   "bytes": 21954
-  },
-  "SkySerie.it": {
-   "file": "logos/SkySerie.it.png",
-   "source": "https://i.imgur.com/ofaaIKf.png",
-   "bytes": 98106
-  },
-  "SkySportMax.it": {
-   "file": "logos/SkySportMax.it.png",
-   "source": "https://i.imgur.com/WS3JZ4F.png",
-   "bytes": 20167
-  },
-  "SultraTV.id": {
-   "file": "logos/SultraTV.id.png",
-   "source": "https://i.imgur.com/cmpbNJz.png",
-   "bytes": 17022
-  },
-  "TCM.es": {
-   "file": "logos/TCM.es.png",
-   "source": "https://i.imgur.com/juCNJxd.png",
-   "bytes": 16344
-  },
-  "TET.ua": {
-   "file": "logos/TET.ua.png",
-   "source": "https://i.imgur.com/Wu6wtbe.png",
-   "bytes": 19549
   },
   "RTelevision.do": {
    "file": "logos/RTelevision.do.jpg",
@@ -39586,21 +38551,6 @@
    "source": "https://i.imgur.com/0Dh1FJZ.png",
    "bytes": 39546
   },
-  "VSportGolf.se": {
-   "file": "logos/VSportGolf.se.png",
-   "source": "https://i.imgur.com/r3XbOmM.png",
-   "bytes": 14259
-  },
-  "VSportMotor.se": {
-   "file": "logos/VSportMotor.se.png",
-   "source": "https://i.imgur.com/zspl8AY.png",
-   "bytes": 50726
-  },
-  "VSportVinter.se": {
-   "file": "logos/VSportVinter.se.png",
-   "source": "https://i.imgur.com/1vtjktv.png",
-   "bytes": 48364
-  },
   "TurismoRDTV.do": {
    "file": "logos/TurismoRDTV.do.jpg",
    "source": "https://www.vivalivetv.com/public/files/shows/0/1/3800-294x165-FFFFFF.jpg",
@@ -39615,11 +38565,6 @@
    "file": "logos/AGRFMTV.py.png",
    "source": "https://i.imgur.com/tg6EjTU.png",
    "bytes": 18888
-  },
-  "AlMamlakaTV.jo": {
-   "file": "logos/AlMamlakaTV.jo.png",
-   "source": "https://i.imgur.com/UeTseMV.png",
-   "bytes": 17780
   },
   "AlMahdiTV.us": {
    "file": "logos/AlMahdiTV.us.png",
@@ -39651,20 +38596,10 @@
    "source": "https://i.imgur.com/1eB9roP.png",
    "bytes": 48735
   },
-  "AttessiaTV.tn": {
-   "file": "logos/AttessiaTV.tn.png",
-   "source": "https://i.imgur.com/kmfRNVy.png",
-   "bytes": 8529
-  },
   "BNChannel.id": {
    "file": "logos/BNChannel.id.png",
    "source": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/BN_Channel.png/960px-BN_Channel.png",
    "bytes": 243345
-  },
-  "BBCAmerica.us": {
-   "file": "logos/BBCAmerica.us.png",
-   "source": "https://imgx.fubo.tv/station_logos/bbc-america_c.png",
-   "bytes": 45926
   },
   "BangBang.al": {
    "file": "logos/BangBang.al.png",
@@ -39675,11 +38610,6 @@
    "file": "logos/BelleAmie.rs.png",
    "source": "https://i.imgur.com/tOlN5Rz.png",
    "bytes": 28307
-  },
-  "BerbereTV.fr": {
-   "file": "logos/BerbereTV.fr.png",
-   "source": "https://i.imgur.com/Uc2PAmL.png",
-   "bytes": 15511
   },
   "BoishakhiTV.bd": {
    "file": "logos/BoishakhiTV.bd.png",
@@ -39716,35 +38646,10 @@
    "source": "https://i.imgur.com/edaAexc.png",
    "bytes": 120429
   },
-  "CanalPlus.fr": {
-   "file": "logos/CanalPlus.fr.png",
-   "source": "https://i.imgur.com/5HcyMnW.png",
-   "bytes": 12461
-  },
-  "CanalPlusBoxOffice.fr": {
-   "file": "logos/CanalPlusBoxOffice.fr.png",
-   "source": "https://i.imgur.com/RPZFpcH.png",
-   "bytes": 16566
-  },
-  "CanalPlusDocs.fr": {
-   "file": "logos/CanalPlusDocs.fr.png",
-   "source": "https://i.imgur.com/WFXhE8f.png",
-   "bytes": 37204
-  },
   "CapuchinTV.ke": {
    "file": "logos/CapuchinTV.ke.png",
    "source": "https://i.imgur.com/VCDSjX7.png",
    "bytes": 7501
-  },
-  "CinePlusFrisson.fr": {
-   "file": "logos/CinePlusFrisson.fr.jpg",
-   "source": "https://i.imgur.com/MwFtbnR.jpeg",
-   "bytes": 9892
-  },
-  "DiscoveryScience.in": {
-   "file": "logos/DiscoveryScience.in.png",
-   "source": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_DISCOVERY_SCIENCE/images/LOGO_HD/image.png",
-   "bytes": 55512
   },
   "DopaChannel.th": {
    "file": "logos/DopaChannel.th.png",
@@ -39760,11 +38665,6 @@
    "file": "logos/ESPNDeportes.us.png",
    "source": "https://imgx.fubo.tv/station_logos/espn-hd-deportes_c.png",
    "bytes": 17205
-  },
-  "ElhiwarEttounsiTV.tn": {
-   "file": "logos/ElhiwarEttounsiTV.tn.png",
-   "source": "https://i.imgur.com/qYG1qLO.png",
-   "bytes": 6976
   },
   "FEM.no": {
    "file": "logos/FEM.no.png",
@@ -39786,35 +38686,10 @@
    "source": "https://i.imgur.com/bM4VZDH.png",
    "bytes": 27883
   },
-  "HannibalTV.tn": {
-   "file": "logos/HannibalTV.tn.png",
-   "source": "https://i.imgur.com/sIMmkBo.png",
-   "bytes": 11531
-  },
-  "HiTV.vn": {
-   "file": "logos/HiTV.vn.png",
-   "source": "https://raw.githubusercontent.com/HaNoiIPTV/HaNoiIPTV.m3u/refs/heads/master/Logo%20kh%C3%A1c/HiTV.png",
-   "bytes": 19967
-  },
-  "KidsTV.id": {
-   "file": "logos/KidsTV.id.png",
-   "source": "https://i.imgur.com/B5YiUIP.png",
-   "bytes": 5658
-  },
   "KawanuaTV.id": {
    "file": "logos/KawanuaTV.id.png",
    "source": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Logo_kawanua_tv.png",
    "bytes": 76113
-  },
-  "LaMelinkanaTV.cl": {
-   "file": "logos/LaMelinkanaTV.cl.png",
-   "source": "https://i.imgur.com/I0nzI1y.png",
-   "bytes": 34847
-  },
-  "LifetimeMovies.us": {
-   "file": "logos/LifetimeMovies.us.png",
-   "source": "https://i.imgur.com/BWmqYTO.png",
-   "bytes": 5045
   },
   "LixdofTV.gh": {
    "file": "logos/LixdofTV.gh.jpg",
@@ -39826,25 +38701,10 @@
    "source": "https://pbs.twimg.com/profile_images/1836009952420274177/FfYonU6r_400x400.jpg",
    "bytes": 12110
   },
-  "MagicaTv.ec": {
-   "file": "logos/MagicaTv.ec.jpg",
-   "source": "https://i.imgur.com/h4FQuIz.jpg",
-   "bytes": 109874
-  },
   "MelodyFM.jo": {
    "file": "logos/MelodyFM.jo.png",
    "source": "https://i.imgur.com/J8omcNz.png",
    "bytes": 98699
-  },
-  "MixBelAraby.eg": {
-   "file": "logos/MixBelAraby.eg.png",
-   "source": "https://i.imgur.com/KucgM9c.png",
-   "bytes": 16964
-  },
-  "MixOne.eg": {
-   "file": "logos/MixOne.eg.webp",
-   "source": "https://scontent.floo1-1.fna.fbcdn.net/v/t39.30808-6/277225837_134631645766228_3889156647454421731_n.jpg?stp=dst-webp_fr_q70&_nc_cat=1&ccb=1-7&_nc_sid=cc3e7e&_nc_ohc=kFRrEz9jc2UQ7kNvwGIAtX_&_nc_oc=AdoHsQx7tz23W4REn45miRcK4oo42U7AMq5U2EBpL9724IBXmEeb2XELQuG5Mng42n0&_nc_zt=23&_nc_ht=scontent.floo1-1.fna&_nc_gid=VmNZ5nyt-Lof-U1DQMyf_A&_nc_ss=7b389&oh=00_AQV0xoPjQzhlEKZ3hlWeevvqvWecFjA4gBqbBdf48z27Iw&oe=6B2A0875",
-   "bytes": 12902
   },
   "NACTV.ca": {
    "file": "logos/NACTV.ca.png",
@@ -39866,21 +38726,6 @@
    "source": "https://i.imgur.com/c2rF3SS.png",
    "bytes": 59343
   },
-  "Nickelodeon.it": {
-   "file": "logos/Nickelodeon.it.png",
-   "source": "https://i.imgur.com/E84jnP8.png",
-   "bytes": 9612
-  },
-  "Nickelodeon.us": {
-   "file": "logos/Nickelodeon.us.png",
-   "source": "https://i.imgur.com/E84jnP8.png",
-   "bytes": 9612
-  },
-  "NovelasTV.fr": {
-   "file": "logos/NovelasTV.fr.png",
-   "source": "https://i.imgur.com/HZw19jM.png",
-   "bytes": 30440
-  },
   "NinaTV.cl": {
    "file": "logos/NinaTV.cl.png",
    "source": "https://cdn.m3u.cl/logo/1552_Nina_TV.png",
@@ -39891,70 +38736,15 @@
    "source": "https://i.imgur.com/u9umNKp.jpeg",
    "bytes": 21106
   },
-  "PiwiPlus.fr": {
-   "file": "logos/PiwiPlus.fr.png",
-   "source": "https://i.imgur.com/Ahckjj2.png",
-   "bytes": 134634
-  },
-  "PlanetePlus.fr": {
-   "file": "logos/PlanetePlus.fr.png",
-   "source": "https://i.imgur.com/RMbMGMg.png",
-   "bytes": 22756
-  },
-  "PlanetePlusAventure.fr": {
-   "file": "logos/PlanetePlusAventure.fr.png",
-   "source": "https://i.imgur.com/h09sbN0.png",
-   "bytes": 116075
-  },
-  "PlanetePlusCrime.fr": {
-   "file": "logos/PlanetePlusCrime.fr.png",
-   "source": "https://i.imgur.com/xGGBbun.png",
-   "bytes": 37294
-  },
-  "PopuTV.py": {
-   "file": "logos/PopuTV.py.png",
-   "source": "https://i.imgur.com/UqCogyZ.png",
-   "bytes": 16383
-  },
   "REYTVCanal39.ec": {
    "file": "logos/REYTVCanal39.ec.jpg",
    "source": "https://i.imgur.com/Vsa29Jx.jpeg",
    "bytes": 39152
   },
-  "RMCSport1.fr": {
-   "file": "logos/RMCSport1.fr.png",
-   "source": "https://i.imgur.com/NsFTG7u.png",
-   "bytes": 52293
-  },
-  "RTK1.xk": {
-   "file": "logos/RTK1.xk.png",
-   "source": "https://i.imgur.com/KTcWcO6.png",
-   "bytes": 2524
-  },
-  "RTK2.xk": {
-   "file": "logos/RTK2.xk.png",
-   "source": "https://i.imgur.com/g6k6xyO.png",
-   "bytes": 3219
-  },
-  "RTSH1.al": {
-   "file": "logos/RTSH1.al.png",
-   "source": "https://i.imgur.com/Y8wotC4.png",
-   "bytes": 2717
-  },
-  "RTSH2.al": {
-   "file": "logos/RTSH2.al.png",
-   "source": "https://i.imgur.com/AZ43XZn.png",
-   "bytes": 3558
-  },
   "RadioRocafuerteTV.ec": {
    "file": "logos/RadioRocafuerteTV.ec.png",
    "source": "https://i.imgur.com/GPoIN7H.png",
    "bytes": 118528
-  },
-  "RadioNuble.cl": {
-   "file": "logos/RadioNuble.cl.png",
-   "source": "https://cdn.m3u.cl/logo/870_Radio_Nuble.png",
-   "bytes": 58103
   },
   "RasoulallahTv.ir": {
    "file": "logos/RasoulallahTv.ir.png",
@@ -39986,16 +38776,6 @@
    "source": "https://i.imgur.com/yBAFZRs.png",
    "bytes": 44457
   },
-  "SCTV2.vn": {
-   "file": "logos/SCTV2.vn.png",
-   "source": "https://i.imgur.com/8i5DXIg.png",
-   "bytes": 21299
-  },
-  "SCTV4.vn": {
-   "file": "logos/SCTV4.vn.png",
-   "source": "https://i.imgur.com/qkZhzQq.png",
-   "bytes": 38120
-  },
   "SCTV6.vn": {
    "file": "logos/SCTV6.vn.png",
    "source": "https://i.imgur.com/2oOVS42.png",
@@ -40015,11 +38795,6 @@
    "file": "logos/SigloXXITV.bo.png",
    "source": "https://i.imgur.com/d1N2WzD.png",
    "bytes": 67804
-  },
-  "SkyPrimafila18.it": {
-   "file": "logos/SkyPrimafila18.it.png",
-   "source": "https://i.imgur.com/tSH7Jo8.png",
-   "bytes": 21954
   },
   "OxiTV.do": {
    "file": "logos/OxiTV.do.jpg",
@@ -40051,40 +38826,15 @@
    "source": "https://i.imgur.com/xhEAw7z.png",
    "bytes": 28670
   },
-  "Telemotril.es": {
-   "file": "logos/Telemotril.es.png",
-   "source": "https://i.imgur.com/4nspLHb.png",
-   "bytes": 4459
-  },
   "Telesantodomingo.do": {
    "file": "logos/Telesantodomingo.do.jpg",
    "source": "https://i.imgur.com/hw64asF.jpeg",
    "bytes": 25259
   },
-  "TelvzaTV.tn": {
-   "file": "logos/TelvzaTV.tn.png",
-   "source": "https://i.imgur.com/3VTZ1QC.png",
-   "bytes": 19501
-  },
-  "TiJi.fr": {
-   "file": "logos/TiJi.fr.png",
-   "source": "https://i.imgur.com/ZjsfAGb.png",
-   "bytes": 86932
-  },
   "TigoSports.bo": {
    "file": "logos/TigoSports.bo.png",
    "source": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Tigo_Sports_2025.png/960px-Tigo_Sports_2025.png",
    "bytes": 57471
-  },
-  "TringTring.al": {
-   "file": "logos/TringTring.al.png",
-   "source": "https://i.imgur.com/VrXyMt5.png",
-   "bytes": 69580
-  },
-  "TunisnaTV.tn": {
-   "file": "logos/TunisnaTV.tn.png",
-   "source": "https://i.imgur.com/EePmh2R.png",
-   "bytes": 14164
   },
   "UniRadioTV.py": {
    "file": "logos/UniRadioTV.py.png",
@@ -40140,6 +38890,526 @@
    "file": "logos/bitMeLatinAmerica.mx.png",
    "source": "https://i.imgur.com/JgXQz6c.png",
    "bytes": 7997
+  },
+  "2MMENA.ma": {
+   "file": "logos/2MMENA.ma.png",
+   "source": "https://i.imgur.com/PJYTfHi.png",
+   "bytes": 16292
+  },
+  "AKTV.id": {
+   "file": "logos/AKTV.id.png",
+   "source": "https://i.imgur.com/DUY5WXf.png",
+   "bytes": 52652
+  },
+  "ABTVBariloche.ar": {
+   "file": "logos/ABTVBariloche.ar.png",
+   "source": "https://i.imgur.com/l4TSfDr.png",
+   "bytes": 217265
+  },
+  "ARTV.pt": {
+   "file": "logos/ARTV.pt.png",
+   "source": "https://i.imgur.com/y00t9hr.png",
+   "bytes": 5892
+  },
+  "AflamTV.ma": {
+   "file": "logos/AflamTV.ma.png",
+   "source": "https://i.imgur.com/XqQxO9J.png",
+   "bytes": 11487
+  },
+  "BET.us": {
+   "file": "logos/BET.us.png",
+   "source": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bd/BET-2021Logo.svg/960px-BET-2021Logo.svg.png",
+   "bytes": 11791
+  },
+  "BharatAtoZ.in": {
+   "file": "logos/BharatAtoZ.in.png",
+   "source": "https://jiotvimages.cdn.jio.com/dare_images/images/Bharat_AtoZ.png",
+   "bytes": 75581
+  },
+  "BragadoTV.ar": {
+   "file": "logos/BragadoTV.ar.png",
+   "source": "https://i.imgur.com/xP88fKG.png",
+   "bytes": 8235
+  },
+  "BlippiFriends.uk": {
+   "file": "logos/BlippiFriends.uk.png",
+   "source": "https://i.imgur.com/ovzTfEm.png",
+   "bytes": 29140
+  },
+  "C5N.ar": {
+   "file": "logos/C5N.ar.png",
+   "source": "https://i.imgur.com/5ZNZYjO.png",
+   "bytes": 6446
+  },
+  "CLTV36.ph": {
+   "file": "logos/CLTV36.ph.png",
+   "source": "https://i.imgur.com/2fGhl7q.png",
+   "bytes": 10522
+  },
+  "CNBCWorld.us": {
+   "file": "logos/CNBCWorld.us.svg",
+   "source": "https://upload.wikimedia.org/wikipedia/commons/e/ee/CNBC_World_2025.svg",
+   "bytes": 5125
+  },
+  "Canal5ElLider.hn": {
+   "file": "logos/Canal5ElLider.hn.png",
+   "source": "https://i.imgur.com/4hEYFa9.png",
+   "bytes": 3388
+  },
+  "Canal5TVMax.py": {
+   "file": "logos/Canal5TVMax.py.png",
+   "source": "https://i.imgur.com/6oihaDM.png",
+   "bytes": 64578
+  },
+  "Carivision.do": {
+   "file": "logos/Carivision.do.png",
+   "source": "https://i.imgur.com/XjGb2UM.png",
+   "bytes": 120726
+  },
+  "Bonairetv.bq": {
+   "file": "logos/Bonairetv.bq.png",
+   "source": "https://i.ibb.co/rG8pHh9/bonaire-tv-logo-596x150.png",
+   "bytes": 41459
+  },
+  "CineMaraton.ro": {
+   "file": "logos/CineMaraton.ro.png",
+   "source": "https://i.imgur.com/BY8UZa0.png",
+   "bytes": 44203
+  },
+  "Cuatro.es": {
+   "file": "logos/Cuatro.es.png",
+   "source": "https://i.imgur.com/NYLnABb.png",
+   "bytes": 14480
+  },
+  "CutupuTV.do": {
+   "file": "logos/CutupuTV.do.jpg",
+   "source": "https://i.imgur.com/vUWxvYw.jpeg",
+   "bytes": 171244
+  },
+  "DAZN1.uk": {
+   "file": "logos/DAZN1.uk.png",
+   "source": "https://i.imgur.com/2Z2EmZF.png",
+   "bytes": 6493
+  },
+  "DAZN3.uk": {
+   "file": "logos/DAZN3.uk.png",
+   "source": "https://i.imgur.com/2rXsq2m.png",
+   "bytes": 10466
+  },
+  "DaVinciAsia.de": {
+   "file": "logos/DaVinciAsia.de.png",
+   "source": "https://i.imgur.com/iBx7K1M.png",
+   "bytes": 29133
+  },
+  "DAZNF1.uk": {
+   "file": "logos/DAZNF1.uk.png",
+   "source": "https://i.imgur.com/yFCr5XX.png",
+   "bytes": 15023
+  },
+  "Divinity.es": {
+   "file": "logos/Divinity.es.png",
+   "source": "https://i.imgur.com/o7fvEr6.png",
+   "bytes": 43579
+  },
+  "DisneyJunior.pl": {
+   "file": "logos/DisneyJunior.pl.svg",
+   "source": "https://upload.wikimedia.org/wikipedia/commons/e/e3/2024_Disney_Jr._Logo.svg",
+   "bytes": 7167
+  },
+  "ElNuevoDiarioTV.do": {
+   "file": "logos/ElNuevoDiarioTV.do.png",
+   "source": "https://i.imgur.com/yjuTl6N.png",
+   "bytes": 18513
+  },
+  "ElHeddafTV.dz": {
+   "file": "logos/ElHeddafTV.dz.png",
+   "source": "https://i.imgur.com/cDkIDIA.png",
+   "bytes": 16353
+  },
+  "EliveTVBrescia.it": {
+   "file": "logos/EliveTVBrescia.it.png",
+   "source": "https://i.imgur.com/gZxjLph.png",
+   "bytes": 6071
+  },
+  "EmanTv.iq": {
+   "file": "logos/EmanTv.iq.png",
+   "source": "https://i.imgur.com/QmgaPSi.png",
+   "bytes": 104519
+  },
+  "FanDuelTV.us": {
+   "file": "logos/FanDuelTV.us.png",
+   "source": "https://i.imgur.com/YPHrFU0.png",
+   "bytes": 77778
+  },
+  "FarraPlay.py": {
+   "file": "logos/FarraPlay.py.png",
+   "source": "https://i.imgur.com/bXWzstH.png",
+   "bytes": 56275
+  },
+  "FX.us": {
+   "file": "logos/FX.us.png",
+   "source": "https://cdn1.edgedatg.com/aws/v2/fxnow/Config/video/9093579/138c80c6dc73af87744353ee32f2fd18/284x160-Q75_138c80c6dc73af87744353ee32f2fd18.png",
+   "bytes": 5295
+  },
+  "FilmMania.hu": {
+   "file": "logos/FilmMania.hu.png",
+   "source": "https://i.imgur.com/crhsomk.png",
+   "bytes": 29210
+  },
+  "FoxSports2.us": {
+   "file": "logos/FoxSports2.us.png",
+   "source": "https://imgx.fubo.tv/station_logos/fs2_c.png",
+   "bytes": 11592
+  },
+  "GuizhouTV.cn": {
+   "file": "logos/GuizhouTV.cn.png",
+   "source": "https://i.imgur.com/nkcKCdr.png",
+   "bytes": 118316
+  },
+  "HBOComedy.us": {
+   "file": "logos/HBOComedy.us.svg",
+   "source": "https://static.hbo.com/2025-09/HBO_Comedy_Plex_Logo_bw_1.svg",
+   "bytes": 2779
+  },
+  "HLAJDTV.kr": {
+   "file": "logos/HLAJDTV.kr.png",
+   "source": "https://i.imgur.com/JM4rxGU.png",
+   "bytes": 5327
+  },
+  "IRIB1.ir": {
+   "file": "logos/IRIB1.ir.png",
+   "source": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/IRIBTV1.svg/960px-IRIBTV1.svg.png",
+   "bytes": 10755
+  },
+  "InfinitaTV.ec": {
+   "file": "logos/InfinitaTV.ec.png",
+   "source": "https://i.imgur.com/1nHxdkR.png",
+   "bytes": 30760
+  },
+  "JiangsuPublicNewsChannel.cn": {
+   "file": "logos/JiangsuPublicNewsChannel.cn.jpg",
+   "source": "https://www.tvchinese.net/uploads/tv/jsgg.jpg",
+   "bytes": 8728
+  },
+  "JingmenComprehensiveNewsChannel.cn": {
+   "file": "logos/JingmenComprehensiveNewsChannel.cn.jpg",
+   "source": "https://www.tvchinese.net/uploads/tv/jmsxwpd.jpg",
+   "bytes": 8557
+  },
+  "JuiceTV.nz": {
+   "file": "logos/JuiceTV.nz.png",
+   "source": "https://i.imgur.com/WaaaW0w.png",
+   "bytes": 27352
+  },
+  "KTV.ug": {
+   "file": "logos/KTV.ug.jpg",
+   "source": "https://i.imgur.com/IA8Srft.jpg",
+   "bytes": 21561
+  },
+  "KoraTV.pe": {
+   "file": "logos/KoraTV.pe.png",
+   "source": "https://i.imgur.com/ahBYv4x.png",
+   "bytes": 163943
+  },
+  "LaSexta.es": {
+   "file": "logos/LaSexta.es.png",
+   "source": "https://i.imgur.com/aKV5voq.png",
+   "bytes": 78648
+  },
+  "MBC2.ae": {
+   "file": "logos/MBC2.ae.png",
+   "source": "https://i.imgur.com/n9mSHuP.png",
+   "bytes": 83218
+  },
+  "MBCAction.ae": {
+   "file": "logos/MBCAction.ae.png",
+   "source": "https://i.imgur.com/OWZAghw.png",
+   "bytes": 14962
+  },
+  "LaayouneTV.ma": {
+   "file": "logos/LaayouneTV.ma.png",
+   "source": "https://i.ibb.co/Q3r5D5d0/image-removebg-preview.png",
+   "bytes": 11844
+  },
+  "MaximaTV.ve": {
+   "file": "logos/MaximaTV.ve.jpg",
+   "source": "https://i.imgur.com/HMZRVL5.jpeg",
+   "bytes": 37035
+  },
+  "MaxivisionCanal8.ec": {
+   "file": "logos/MaxivisionCanal8.ec.jpg",
+   "source": "https://i.imgur.com/rlFAtnO.jpeg",
+   "bytes": 19773
+  },
+  "MercurioNoticias.ar": {
+   "file": "logos/MercurioNoticias.ar.png",
+   "source": "https://i.imgur.com/sfd87LX.png",
+   "bytes": 9135
+  },
+  "Mezzo.fr": {
+   "file": "logos/Mezzo.fr.png",
+   "source": "https://i.imgur.com/auNdGeW.png",
+   "bytes": 11479
+  },
+  "NGFederal.ar": {
+   "file": "logos/NGFederal.ar.png",
+   "source": "https://i.imgur.com/lJCIqYn.png",
+   "bytes": 9477
+  },
+  "NickJr.us": {
+   "file": "logos/NickJr.us.png",
+   "source": "https://i.imgur.com/KT4tdQs.png",
+   "bytes": 13528
+  },
+  "NickJr.ro": {
+   "file": "logos/NickJr.ro.png",
+   "source": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Nick_Jr._logo_2023_(outline).svg/960px-Nick_Jr._logo_2023_(outline).svg.png",
+   "bytes": 57427
+  },
+  "NickJrToo.uk": {
+   "file": "logos/NickJrToo.uk.png",
+   "source": "https://i.imgur.com/Fa9Nqt9.png",
+   "bytes": 18703
+  },
+  "OmideIranTV.us": {
+   "file": "logos/OmideIranTV.us.png",
+   "source": "https://i.imgur.com/CeMf68L.png",
+   "bytes": 4661
+  },
+  "Odeon24.it": {
+   "file": "logos/Odeon24.it.png",
+   "source": "https://i.imgur.com/Ho7SdXY.png",
+   "bytes": 6687
+  },
+  "OxygenTrueCrime.us": {
+   "file": "logos/OxygenTrueCrime.us.jpg",
+   "source": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQLHllDxPOMAnkaIC6Z9eqYuUQTfrHqORezzfwXQv9F6hpTSKxk_HIoHCa3b5oqGlkPUQc&usqp=CAU",
+   "bytes": 6036
+  },
+  "PeriyarVision.in": {
+   "file": "logos/PeriyarVision.in.png",
+   "source": "https://play-lh.googleusercontent.com/Oh0y8uEVV7LIlMBig3mi5xthzsUeOMWXxkHh6CpNf8uousEVwTCCEgLnNIYPPOd5aWw5f7lAWOqPqP93y2H7",
+   "bytes": 94417
+  },
+  "PremierSports1.ie": {
+   "file": "logos/PremierSports1.ie.png",
+   "source": "https://i.imgur.com/eOybZMU.png",
+   "bytes": 12073
+  },
+  "PravdaTUTLviv.ua": {
+   "file": "logos/PravdaTUTLviv.ua.png",
+   "source": "https://i.imgur.com/IloW37o.png",
+   "bytes": 14178
+  },
+  "PremierSports2.ie": {
+   "file": "logos/PremierSports2.ie.png",
+   "source": "https://i.imgur.com/Fx1n84p.png",
+   "bytes": 14021
+  },
+  "RCTV.id": {
+   "file": "logos/RCTV.id.png",
+   "source": "https://i.imgur.com/CyIlt0y.png",
+   "bytes": 8023
+  },
+  "RCTI.id": {
+   "file": "logos/RCTI.id.png",
+   "source": "https://i.imgur.com/iLFx8ia.png",
+   "bytes": 7472
+  },
+  "RTVNuble.cl": {
+   "file": "logos/RTVNuble.cl.png",
+   "source": "https://i.imgur.com/BDKgDZG.png",
+   "bytes": 153738
+  },
+  "RTPNoticias.pt": {
+   "file": "logos/RTPNoticias.pt.png",
+   "source": "https://cdn-images.rtp.pt/common/img/channels/logos/color/horizontal/rtpnoticias_2026.png",
+   "bytes": 17883
+  },
+  "RTV21Sat.rs": {
+   "file": "logos/RTV21Sat.rs.jpg",
+   "source": "https://raw.githubusercontent.com/songwenhui239/Songwenhui239/refs/heads/main/RTV%2021%20Sat.jpeg",
+   "bytes": 40973
+  },
+  "RadioLaNueva977FMTulcan.ec": {
+   "file": "logos/RadioLaNueva977FMTulcan.ec.png",
+   "source": "https://i.imgur.com/19FN4Lp.png",
+   "bytes": 165817
+  },
+  "RadioFMMundoQuito.ec": {
+   "file": "logos/RadioFMMundoQuito.ec.png",
+   "source": "https://i.imgur.com/1nNnYQO.png",
+   "bytes": 9086
+  },
+  "RadioTVMega.bo": {
+   "file": "logos/RadioTVMega.bo.png",
+   "source": "https://i.imgur.com/pwRhOHB.png",
+   "bytes": 20962
+  },
+  "RadioRomaniaAntenaSatelor.ro": {
+   "file": "logos/RadioRomaniaAntenaSatelor.ro.svg",
+   "source": "https://www.antenasatelor.ro/templates/default/images/custom/logo-main.svg",
+   "bytes": 37755
+  },
+  "RedInteriorTV.py": {
+   "file": "logos/RedInteriorTV.py.png",
+   "source": "https://i.imgur.com/z89GLCw.png",
+   "bytes": 6355
+  },
+  "SPCCanal15.bo": {
+   "file": "logos/SPCCanal15.bo.jpg",
+   "source": "https://i.imgur.com/8GzjELt.jpeg",
+   "bytes": 40679
+  },
+  "STOUChannel.th": {
+   "file": "logos/STOUChannel.th.png",
+   "source": "https://i.imgur.com/L3T2QZz.png",
+   "bytes": 5697
+  },
+  "RadioClasicaTV.bo": {
+   "file": "logos/RadioClasicaTV.bo.png",
+   "source": "https://radioclasicapotosi.com/players/nexoplayer/assets/logo.png",
+   "bytes": 37062
+  },
+  "SenalesTV.do": {
+   "file": "logos/SenalesTV.do.png",
+   "source": "https://i.imgur.com/7Zr79F2.png",
+   "bytes": 23271
+  },
+  "ShowtimeShowcase.us": {
+   "file": "logos/ShowtimeShowcase.us.png",
+   "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Showtime_Showcase.svg/960px-Showtime_Showcase.svg.png",
+   "bytes": 16357
+  },
+  "SolTV.gt": {
+   "file": "logos/SolTV.gt.png",
+   "source": "https://i.ibb.co/YXYv8sf/logo-soltv2.png",
+   "bytes": 46823
+  },
+  "SqalaTV.pe": {
+   "file": "logos/SqalaTV.pe.png",
+   "source": "https://i.imgur.com/DJ05m8s.png",
+   "bytes": 12281
+  },
+  "StarzEncore.us": {
+   "file": "logos/StarzEncore.us.png",
+   "source": "https://i.imgur.com/5ieoKO1.png",
+   "bytes": 1277
+  },
+  "StarzEdge.us": {
+   "file": "logos/StarzEdge.us.png",
+   "source": "https://i.imgur.com/MvH3Cz2.png",
+   "bytes": 1818
+  },
+  "SucremantaTV.bo": {
+   "file": "logos/SucremantaTV.bo.png",
+   "source": "https://i.imgur.com/noN0Yhe.png",
+   "bytes": 10305
+  },
+  "Syfy.es": {
+   "file": "logos/Syfy.es.png",
+   "source": "https://i.imgur.com/4fMWhUE.png",
+   "bytes": 15453
+  },
+  "TDTMultimedia.bo": {
+   "file": "logos/TDTMultimedia.bo.png",
+   "source": "https://i.imgur.com/JkCywl5.png",
+   "bytes": 61992
+  },
+  "TELE6.bo": {
+   "file": "logos/TELE6.bo.png",
+   "source": "https://i.imgur.com/p7tt72X.png",
+   "bytes": 13223
+  },
+  "TNE.cl": {
+   "file": "logos/TNE.cl.png",
+   "source": "https://i.imgur.com/8QbvXva.png",
+   "bytes": 54530
+  },
+  "TSi.hn": {
+   "file": "logos/TSi.hn.png",
+   "source": "https://i.imgur.com/GEyxDnf.png",
+   "bytes": 127699
+  },
+  "TVCanindeyu.py": {
+   "file": "logos/TVCanindeyu.py.jpg",
+   "source": "https://i.imgur.com/cateqjx.jpeg",
+   "bytes": 32163
+  },
+  "TVCentro272HD.hn": {
+   "file": "logos/TVCentro272HD.hn.jpg",
+   "source": "https://i.imgur.com/Wo2scQf.jpg",
+   "bytes": 15578
+  },
+  "TVGRANDENATALHDTVBRASIL.br": {
+   "file": "logos/TVGRANDENATALHDTVBRASIL.br.png",
+   "source": "https://i.imgur.com/MTuErdw.png",
+   "bytes": 69136
+  },
+  "TVLegislativa.ec": {
+   "file": "logos/TVLegislativa.ec.png",
+   "source": "https://i.imgur.com/3Y6Lp5l.png",
+   "bytes": 9088
+  },
+  "TVSulBahia.br": {
+   "file": "logos/TVSulBahia.br.png",
+   "source": "https://i.imgur.com/qM6nMWm.png",
+   "bytes": 7052
+  },
+  "TV1.dz": {
+   "file": "logos/TV1.dz.png",
+   "source": "https://i.imgur.com/F0DOrxX.png",
+   "bytes": 28458
+  },
+  "TVenLinea.pe": {
+   "file": "logos/TVenLinea.pe.png",
+   "source": "https://i.imgur.com/txV8lw0.png",
+   "bytes": 80069
+  },
+  "TV5MondeAsia.fr": {
+   "file": "logos/TV5MondeAsia.fr.png",
+   "source": "https://jiotvimages.cdn.jio.com/dare_images/images/TV_5_Monde.png",
+   "bytes": 20313
+  },
+  "TamazightTV.ma": {
+   "file": "logos/TamazightTV.ma.png",
+   "source": "https://freebox.cdn.scw.iliad.fr/552_56201db052.png",
+   "bytes": 92753
+  },
+  "TelevisionTarapoto.pe": {
+   "file": "logos/TelevisionTarapoto.pe.png",
+   "source": "https://i.imgur.com/Dzen7sh.png",
+   "bytes": 64110
+  },
+  "TheMovieChannel.us": {
+   "file": "logos/TheMovieChannel.us.png",
+   "source": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/The_Movie_Channel.svg/960px-The_Movie_Channel.svg.png",
+   "bytes": 24366
+  },
+  "ThendralTV.in": {
+   "file": "logos/ThendralTV.in.png",
+   "source": "https://i.imgur.com/kQK80gB.png",
+   "bytes": 7047
+  },
+  "VeoTelevision.co": {
+   "file": "logos/VeoTelevision.co.png",
+   "source": "https://i.imgur.com/9tZae88.png",
+   "bytes": 70654
+  },
+  "VisionSur.pe": {
+   "file": "logos/VisionSur.pe.png",
+   "source": "https://i.imgur.com/AbZYWEQ.png",
+   "bytes": 47489
+  },
+  "VisionTV.gt": {
+   "file": "logos/VisionTV.gt.png",
+   "source": "https://i.imgur.com/S0JrfIl.png",
+   "bytes": 74001
+  },
+  "WorldTVGuatemala.gt": {
+   "file": "logos/WorldTVGuatemala.gt.png",
+   "source": "https://i.ibb.co/G4cTmRgz/World-Tv-Guatemala.png",
+   "bytes": 252612
   }
  },
  "flags": {
@@ -40315,7 +39585,6 @@
   "ER": "🇪🇷",
   "EE": "🇪🇪",
   "ZA": "🇿🇦",
-  "SS": "🇸🇸",
   "JM": "🇯🇲",
   "JP": "🇯🇵"
  }
